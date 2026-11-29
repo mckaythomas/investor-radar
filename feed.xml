@@ -4,8 +4,20 @@
     <title>Investor Radar — Conversation Briefing</title>
     <link>https://github.com/mckaythomas/investor-radar</link>
     <description>A two-minute scan of the people, claims and events moving health tech, AI and venture conversations. Each item explains the read, who is talking, what sparked it and why it matters now.</description>
-    <lastBuildDate>Sun, 29 Nov 2026 15:05:00 GMT</lastBuildDate>
-        <item>
+    <lastBuildDate>Sun, 29 Nov 2026 15:10:00 GMT</lastBuildDate>
+            <item>
+      <title>[Matt Pavelle / Doctronic] US frontier models are pulling ahead again - and why provenance matters for medical AI</title>
+      <link>https://www.linkedin.com/posts/mattpavelle_the-chinese-open-weight-push-was-supposed-share-7531741420462882816-l0jw/</link>
+      <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
+      <description>Pavelle's Thanksgiving-week take: the Chinese open-weight push did not erase the US lead. He cites Artificial Analysis' current index showing no Chinese model in the top 10 and every new frontier high set by a US model, and argues the gap is growing. On the distillation fight: the September joint federal advisory named six Chinese labs; Anthropic had its trillion-dollar IPO while three Chinese tech indexes have shed $1.7 trillion since June and Zhipu is down more than 85% from its peak; Alibaba shipped Qwen4-Max as API-only with open weights promised only for smaller models. On US open weights: NVIDIA's Nemotron (which Doctronic works with) is improving fast, with Meta and Thinking Machines shipping alternatives that still trail the best Chinese open weights. His stake: at Doctronic he needs to know where a model came from and trust how it was trained, which is easier when leading models are built domestically. Source flags: the index rankings and dollar figures are his citations, not independently verified here, and Doctronic has a commercial relationship with NVIDIA's Nemotron.</description>
+    </item>
+    <item>
+      <title>[Dr. Thomas Kelly / Heidi] Agents will be rate-limited by access to systems of record: reads follow clinician permissions, writes are earned</title>
+      <link>https://www.linkedin.com/posts/tomkeykong_healthcare-productivity-is-going-to-be-rate-share-7531556015012642816-1ws1/</link>
+      <pubDate>Thu, 26 Nov 2026 15:00:00 GMT</pubDate>
+      <description>Kelly (CEO and founder of Heidi) calls access to systems of record the health policy issue of our time: agents are capable enough to help with the capacity crisis, and the binding constraint is read and write access across systems. His analogy is ecommerce, where Amazon and others block AI shopping agents and consumers just go to another store; in healthcare the data is captured in the practices where you are seen, so there is no elsewhere and no incentive to open it up. His proposed rule set: reads should follow the clinician's own permissions; writes should be earned with clinician sign-off and a full audit trail for every agent action; whoever connects an agent to the record owns what it does. 185 reactions, 44 comments as of Nov 29. Directly relevant to Felt's care-stack positioning - this is the access-layer argument for clinical infrastructure. Source flags: opinion post by the CEO of an AI-scribe company whose product depends on exactly this access.</description>
+    </item>
+<item>
       <title>[Kseniia Zarubina / THCB] How pulmonologists actually decide when the evidence disagrees</title>
       <link>https://thehealthcareblog.com/blog/2026/11/24/how-do-pulmonologists-make-clinical-decisions-when-cases-are-unclear/</link>
       <pubDate>Tue, 24 Nov 2026 06:00:00 GMT</pubDate>
