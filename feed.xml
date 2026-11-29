@@ -4,8 +4,68 @@
     <title>Investor Radar — Conversation Briefing</title>
     <link>https://github.com/mckaythomas/investor-radar</link>
     <description>A two-minute scan of the people, claims and events moving health tech, AI and venture conversations. Each item explains the read, who is talking, what sparked it and why it matters now.</description>
-    <lastBuildDate>Mon, 23 Nov 2026 16:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:05:00 GMT</lastBuildDate>
+        <item>
+      <title>[Kseniia Zarubina / THCB] How pulmonologists actually decide when the evidence disagrees</title>
+      <link>https://thehealthcareblog.com/blog/2026/11/24/how-do-pulmonologists-make-clinical-decisions-when-cases-are-unclear/</link>
+      <pubDate>Tue, 24 Nov 2026 06:00:00 GMT</pubDate>
+      <description>Zarubina (physician and product manager at Eximion) opens with a Canadian study that retested 613 adults diagnosed with asthma in the prior five years and ruled it out in 203 of them, about one in three; fewer than half of those 203 had airflow measured at the original diagnosis. Her real subject is how good pulmonologists reason through overlapping signals (cough, breathlessness, ground-glass opacity, low diffusing capacity) when a clean answer is rare: let the history set the odds, read lung function as a clue rather than a verdict, treat a mismatch between severity and numbers as information. Two grounding stats: in a VA study of patients hospitalized with a pneumonia diagnosis, clinicians recorded doubt in 58% of ED notes; a review of 123 papers on diagnostic uncertainty found none defined the term. Source flag: essay by a physician who works at a medical AI company; the argument serves the case for decision support, which is also her day job.</description>
+    </item>
     <item>
+      <title>[Gennady Gekht / THCB] The rural AI trust problem is really healthcare-system distrust</title>
+      <link>https://thehealthcareblog.com/blog/2026/11/23/what-drives-the-real-trust-problem-in-rural-healthcare-spoiler-its-not-ai/</link>
+      <pubDate>Mon, 23 Nov 2026 06:00:00 GMT</pubDate>
+      <description>Gekht pushes back on the narrative that rural patients uniquely distrust healthcare AI: they are being asked to trust a system that already failed them, and AI reads as an extension of it. A 2024 national study of 443,000+ US adults found the share reporting a lot of trust in physicians and hospitals fell from 71.5% in 2020 to 40.1% in 2024, with rural residence independently associated with lower trust. A 2026 study of 545 rural and small-town primary-care patients in Poland found 43% neutral, 31% negative and 25% positive on healthcare AI, and place of residence did not predict attitudes; education, age, familiarity and the availability of human support did. His design implication: AI that visibly supports a known local clinician will be judged differently from an algorithm deciding inside a remote system. Source flag: opinion essay; the US trust trend is survey data, the Poland study is small and cross-sectional.</description>
+    </item>
+    <item>
+      <title>[Lorenzo Giuntini / THCB] Explaining a scan and reading it are different jobs; AI keeps merging them</title>
+      <link>https://thehealthcareblog.com/blog/2026/11/20/explaining-my-scan-and-reading-it-are-different-jobs-ai-keeps-merging-them/</link>
+      <pubDate>Fri, 20 Nov 2026 06:00:00 GMT</pubDate>
+      <description>Giuntini, who built a patient-facing imaging AI tool after years of leaving appointments with unexplained reports, names a distinction the category keeps blurring: translating an existing radiologist's report into plain language is one task, interpreting primary images is another, and they do not deserve the same trust just because they share a chat interface. He cites July 2026 RSNA-described research in which AI-generated simplified radiology reports improved patient comprehension and reduced anxiety in a vignette-based survey - evidence for the explanation task, not for image interpretation. The failure mode he flags: a session starts with 'what does this report mean' and drifts into 'what is wrong with me' with no visible change in the system's claimed role. Source flag: the author builds in this space and is arguing for product categories that separate explanation from interpretation.</description>
+    </item>
+    <item>
+      <title>[Hana Kahleova / THCB] Three agencies could define 'GLP-1 Friendly'; none has</title>
+      <link>https://thehealthcareblog.com/blog/2026/11/19/three-agencies-could-define-glp-1-friendly-none-has/</link>
+      <pubDate>Thu, 19 Nov 2026 06:00:00 GMT</pubDate>
+      <description>Kahleova (clinical researcher, diet and type 2 diabetes) tracks the GLP-1 Friendly label now appearing on frozen dinners and supplements aimed at the roughly 12% of US adults who have taken one of the drugs. The term has no federal definition: USDA has approved it on some labels while stressing those approvals create no standard, and Kyle Diamantas, then FDA's top food official and now acting commissioner, told Bloomberg Law in March the agency had no action planned. On the science: a July scoping review gathered 52 trials of isolated fibers, most single-dose with a typical enrollment of 19 people, and fewer than a third found any rise in GLP-1. Her own randomized crossover trial (60 men, 20 with type 2 diabetes) found a plant-based breakfast raised GLP-1 30.5% versus an isocaloric processed pork-and-cheese meal, though the meals differed in fiber, saturated fat and sugar, so the driver is not isolated. Source flag: the headline meal result is the author's own study.</description>
+    </item>
+    <item>
+      <title>[Pouyan Golshani / THCB] FDA weighs generative-AI device rules; radiology's 30-year head start is the evidence base</title>
+      <link>https://thehealthcareblog.com/blog/2026/11/18/physicians-already-vet-ai-tools-regulation-should-let-them/</link>
+      <pubDate>Wed, 18 Nov 2026 06:00:00 GMT</pubDate>
+      <description>Golshani (neuroradiologist) responds to FDA's discussion paper on generative AI-enabled medical devices with the authorization record of the specialty that has lived with regulated AI longest: of 1,430 AI-enabled device authorizations from 1995 through 2025, 1,094 (76.5%) were reviewed by the radiology panel, and radiology, cardiovascular and neurology together account for 90.6%; none was recorded under a psychiatry panel. Annual authorizations rose from about 1.8 a year to 264. His market-structure point: of 740 companies, 502 (67.8%) hold a single authorized device, so drug-style premarket burdens fall hardest on single-product innovators. The ask: for clinician-reviewed tools that do not run autonomously or alter the underlying study, put responsibility on the practices that use them rather than on premarket review. He states the caveats himself: authorizations are not adoption or patient benefit, and FDA's list is not comprehensive. Source flag: the cited analysis is the author's own peer-reviewed paper.</description>
+    </item>
+    <item>
+      <title>[Jessica Holton / THCB] Ours Privacy CEO on the pixel lawsuits that reset health marketing (sponsored interview)</title>
+      <link>https://thehealthcareblog.com/blog/2026/11/17/jessica-holton-ours-privacy/</link>
+      <pubDate>Tue, 17 Nov 2026 17:52:50 GMT</pubDate>
+      <description>Matthew Holt interviews Jessica Holton, CEO of Ours Privacy, in a THCB Spotlight. The starting point: the wave of FTC actions and fines against hospitals and digital health companies for ad pixels that sent patient browsing behavior back to Meta and other platforms, a story that faded from the news but permanently changed how health companies can buy ads. Holton explains what a pixel is, why the enforcement caught so many providers, and pitches Ours Privacy's approach to customer identification that aims to keep marketers' data quality while staying inside privacy rules. Source flag: this interview is part of a paid partnership between Ours Privacy and THCB, so treat it as vendor framing; the regulatory background (FTC enforcement on health ad tracking) is real and well documented.</description>
+    </item>
+    <item>
+      <title>[Steven Zecola / THCB] The mid-terms will not fix what is broken at HHS</title>
+      <link>https://thehealthcareblog.com/blog/2026/11/16/the-mid-term-elections-will-not-resolve-the-dysfunction-at-hhs/</link>
+      <pubDate>Mon, 16 Nov 2026 06:00:00 GMT</pubDate>
+      <description>Zecola argues the incoming Democratic House and Senate will relieve political pressure on HHS scientists but not the underlying dysfunction: two years of tension between the scientific community and Trump's appointees produced wins on vaccines and abortion-related restrictions, yet no progress on modernizing drug approval. He calls the current mode 'managing by press release' - initiatives on personalized gene therapies, rare-disease development, AI-enabled healthcare and real-time trials that have not changed how therapies actually move through approval. His test case: FDA has held data for over a year on an innovative therapy for familial adenomatous polyposis (FAP), a condition affecting 50,000+ US survivors whose only current option is repeated colonoscopies and eventual colectomy, with early detection costing $10k+ and late detection $37k+. Source flag: advocacy essay; the FAP cost and prevalence figures are the author's and not independently sourced in the piece.</description>
+    </item>
+    <item>
+      <title>[Adam Cohen / THCB] 340B's next chapter will be won or lost on data</title>
+      <link>https://thehealthcareblog.com/blog/2026/11/13/340bs-next-chapter-will-be-won-or-lost-on-data-most-organizations-arent-ready/</link>
+      <pubDate>Fri, 13 Nov 2026 06:00:00 GMT</pubDate>
+      <description>Cohen's argument cuts past the 340B policy fight: whatever the program looks like next, value will depend on documenting every discounted transaction with defensible data, and most covered entities cannot do that today. Scale: covered entities purchased roughly $100 billion in outpatient drugs through 340B in 2025, per HRSA, nearly double the 2022 total. The operational shift is HRSA's revised rebate pilot, scheduled to begin January 2027: instead of a point-of-purchase discount, participating providers pay more upfront, submit claims data and receive the 340B price afterward, moving the burden of proof onto transaction-level eligibility. Substantiating one transaction can require pharmacy claims, medical claims, encounter records, payer data, wholesaler records and contract-pharmacy files, which in practice live in different systems. Source flag: trade-press style essay by a healthcare data consultant; the rebate pilot's start date and design should be rechecked against HRSA before anyone cites it externally.</description>
+    </item>
+    <item>
+      <title>[Andrew Tsang / THCB] Healthcare Is the Only Industry, Part 2: everyone else's bill</title>
+      <link>https://thehealthcareblog.com/blog/2026/11/12/healthcare-is-the-only-industry-part-2/</link>
+      <pubDate>Thu, 12 Nov 2026 06:00:00 GMT</pubDate>
+      <description>Part 2 of Tsang's essay makes the negative-externality case: part of what gets counted as healthcare's cost problem is the cost of other industries' products. Smoking generated more than $240 billion in healthcare spending, and it took the 1998 settlement with 46 states to send even part of that bill back to tobacco companies; obesity alone is tied to $173 billion in annual medical costs; forever chemicals show up in nearly half of US taps. His framing: a cigarette company books the sale and keeps the profit, while the lung disease arrives years later on an insurer's claim, and fixing hospital billing does nothing about what put the patient in the bed. Pairs with Part 1 (Nov 11). Source flag: polemic essay; the dollar figures are cited to public studies but assembled to argue a thesis.</description>
+    </item>
+    <item>
+      <title>[Andrew Tsang / THCB] Healthcare Is the Only Industry, Part 1: the growth thesis nobody argues</title>
+      <link>https://thehealthcareblog.com/blog/2026/11/11/healthcare-is-the-only-industry-part-1/</link>
+      <pubDate>Wed, 11 Nov 2026 06:00:00 GMT</pubDate>
+      <description>Tsang's contrarian premise: healthcare ($5.3 trillion, 18% of GDP, $15,000+ per person, roughly 24 million jobs) should keep growing, because it is the only industry whose product is human capacity and the only one left holding the smoker's lungs, the drinker's liver and the soda kid's blood sugar after every other industry has cashed out. He wants the word 'industry' reclaimed rather than apologized for, and argues that more money going to health is what getting richer is for - more years, and more ability to use them. Part 1 sets the frame; Part 2 (Nov 12) makes the externality accounting argument. Source flag: opinion essay, deliberately provocative; the macro figures are standard CMS/BEA territory.</description>
+    </item>
+<item>
 <title>[Farr &amp; Reader / Second Opinion] HHS's big picture for health AI: the HIPAA access rule is final, but not yet binding</title>
 <link>https://www.secondopinion.media/round-up-2026-11-21/</link>
 <pubDate>Sat, 21 Nov 2026 19:30:00 GMT</pubDate>
