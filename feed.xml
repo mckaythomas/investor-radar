@@ -4,8 +4,14 @@
     <title>Investor Radar — Conversation Briefing</title>
     <link>https://github.com/mckaythomas/investor-radar</link>
     <description>A two-minute scan of the people, claims and events moving health tech, AI and venture conversations. Each item explains the read, who is talking, what sparked it and why it matters now.</description>
-    <lastBuildDate>Sun, 29 Nov 2026 15:10:00 GMT</lastBuildDate>
-            <item>
+    <lastBuildDate>Mon, 30 Nov 2026 15:05:00 GMT</lastBuildDate>
+                <item>
+      <title>[Priyanka Agarwal / THCB] Agents will be adopted in healthcare at the pace of trust: three questions a front desk needs answered</title>
+      <link>https://thehealthcareblog.com/blog/2026/11/30/ai-agents-can-connect-every-american-to-better-care-but-they-need-to-answer-three-questions/</link>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 GMT</pubDate>
+      <description>Agarwal (hospital medicine attending turned co-founder and CEO of HealthEx) argues clinics will increasingly defer or block AI-agent requests they cannot verify, as retailers have, and that blanket refusal costs patients: slipped referrals, labs and follow-ups. Her framework: before a provider or plan acts on an agent's request it must be able to verify (1) who the agent represents, at a known level of identity assurance, with no agent logging in on a patient's password; (2) what the person authorized, with consent naming the organization, data and action and revocable at any time, and anything beyond that going back to the person; (3) whether the health context is traceable to a verified source rather than typed from memory. Data points she cites: KFF polling that nearly three in ten US adults use AI for health information at least monthly, up from one in six two years ago; over a billion health records exchanged through TEFCA per HHS/ONC. HealthEx joined Sierra's Personal Agent Protocol (Poppy) as a design partner this month alongside 100+ companies. Pairs with Kelly's Nov 26 post; on Felt's care-stack thesis. Source flags: the author's company sells exactly this layer and the piece ends with a pitch; the KFF and TEFCA figures are her citations, not rechecked here.</description>
+    </item>
+<item>
       <title>[Matt Pavelle / Doctronic] US frontier models are pulling ahead again - and why provenance matters for medical AI</title>
       <link>https://www.linkedin.com/posts/mattpavelle_the-chinese-open-weight-push-was-supposed-share-7531741420462882816-l0jw/</link>
       <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
