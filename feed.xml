@@ -4,7 +4,13 @@
     <title>Investor Radar — Conversation Briefing</title>
     <link>https://github.com/mckaythomas/investor-radar</link>
     <description>A two-minute scan of the people, claims and events moving health tech, AI and venture conversations. Each item explains the read, who is talking, what sparked it and why it matters now.</description>
-    <lastBuildDate>Tue, 01 Dec 2026 15:05:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:05:00 GMT</lastBuildDate>
+    <item>
+      <title>[Harshit Singh and Khagemba Chingakham / THCB] Medicare's GLP-1 Bridge works because plans carry no risk: payers rent members, so nobody buys 20-year benefits</title>
+      <link>https://thehealthcareblog.com/blog/2026/12/02/nobody-wants-to-own-the-risk-on-obesity-drugs-medicare-just-proved-it/</link>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 GMT</pubDate>
+      <description>The authors argue the Medicare GLP-1 Bridge, which began paying for obesity drugs July 1, is a quiet admission that insurers will not carry risk on drugs whose payoff lands 15 to 20 years out. Their core point: no payer keeps a member long enough (median employee tenure under four years, annual plan pricing, annual Part D open season), and there is no market in members, so a plan that improves a member's health gets nothing back when the member leaves. The BMI-threshold fight is therefore a financial question about how long a payer holds the patient, not a clinical one. They also note ICER found high long-term value at current net prices while its own CMO warned the eligible population could strain the system, and that cost per QALY answers a societal question, not a payer's 12-month one. Primary-source check on the policy facts: CMS's Apr 21, 2026 HPMS notice and its Bridge page confirm the Bridge is a Section 402 demonstration outside the Part D coverage and payment flow, run July 1, 2026 through Dec 31, 2027 (extended), with Part D sponsors carrying no risk, one central processor for prior authorization, claims and pharmacy payment, and the Part D portion of BALANCE delayed for CY2027 pending evaluation; State Medicaid applications for BALANCE stayed open through Jul 31, 2026. CMS's stated reason is sponsor feedback and data collection; the authors' claim that low insurer participation drove the delay comes from trade coverage and CMS has not confirmed it. Source flags: opinion essay; the tenure and ICER points are the authors' citations, not rechecked. Relevance: the incentive-misalignment argument is the investor-side case for who pays for prevention and care infrastructure.</description>
+    </item>
     <item>
       <title>[John Samaras / THCB] Six federal health plans will charge 50% for weight-loss GLP-1s in 2027, plus a new behavioral-therapy rule (author runs GLP Chart)</title>
       <link>https://thehealthcareblog.com/blog/2026/12/01/six-federal-plans-will-charge-half-the-cost-of-weight-loss-glp-1s-in-2027/</link>
