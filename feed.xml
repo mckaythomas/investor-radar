@@ -4,7 +4,19 @@
     <title>Investor Radar — Conversation Briefing</title>
     <link>https://github.com/mckaythomas/investor-radar</link>
     <description>A two-minute scan of the people, claims and events moving health tech, AI and venture conversations. Each item explains the read, who is talking, what sparked it and why it matters now.</description>
-    <lastBuildDate>Fri, 04 Dec 2026 15:05:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:05:00 GMT</lastBuildDate>
+    <item>
+      <title>[Halle Tecco] A recap of 2026 digital health exits: 12 acquisitions, zero IPOs, 14 new unicorns</title>
+      <link>https://halletecco.substack.com/p/a-recap-of-2026-digital-health-exits</link>
+      <pubDate>Mon, 07 Dec 2026 12:53:48 GMT</pubDate>
+      <description>Tecco's annual exit tally (free newsletter, data through Dec 4, 2026, called a few weeks early). Funding: on track for nearly $15B in VC. Exits: 12 acquisitions of private VC-backed digital health companies at $100M+ (second-highest count she has tracked after 2021's 15), worth about $4.9B total versus $8.5B last year; median deal about $280M versus $750M in 2025. Only two topped $1B: Hims &amp; Hers buying Eucalyptus ($1.15B) and Roche buying PathAI ($1.05B). IPOs: zero, Oura filed its S-1 in September then postponed; Freenome listed by SPAC at about $1.1B, down from $2.2B private. Public markets: market-cap-weighted index of 72 digital health stocks up 10.1% versus S&amp;P 500 up 6.6%, but the median stock is down nearly 9% (Hinge +156%, Oscar +79%, Progyny +48%; Hims -54%, iRhythm -43%, Doximity -34%). Her read: digital health companies became the buyers (5 of 12 deals, about half of exit value, including Hinge, Oura and Sword), incumbents like UnitedHealth pulled back, median exit-to-funding ratio fell to 4.5x from 9.4x, and 14 new unicorns (benefits and navigation, D2C and virtual care, AI agents) keep minting faster than exits. Why it matters for Felt: concentrated megarounds plus thin exits means investors will lean on revenue and acquirer logic. Source flag: the numbers are Tecco's own tracking of public reports (excludes PE-owned deals such as the roughly $12B Ensemble Health sale); not independently verified here. The companion podcast segment was not reviewed.</description>
+    </item>
+    <item>
+      <title>[Second Opinion] State medical boards zoom in on AI doctors: FSMB draft guidance expected Tuesday</title>
+      <link>https://www.secondopinion.media/round-up-2026-12-05/</link>
+      <pubDate>Sun, 06 Dec 2026 15:30:00 GMT</pubDate>
+      <description>Second Opinion (Christina Farr) reports the Federation of State Medical Boards will issue draft guidance on Tuesday (Dec 8) on how state medical boards should oversee AI doctors; public comment will be open and final guidance is due in the spring. The FSMB confirmed the draft to Second Opinion but declined to discuss content; the substance (boards and the doctors they license should oversee AI deployments, support for state AI sandboxes) comes from three unnamed people with knowledge of the document. This is a draft not yet published, so it is not a rule. Also in the roundup per its teaser: the DEA telehealth rule for controlled substances, a Judy Faulkner profile, and K Health CEO Ran Shaul on who drives healthcare AI. Only the RSS intro was read; the teaser items are unreviewed. Check the FSMB draft text once posted before relying on any detail.</description>
+    </item>
     <item>
       <title>[Second Opinion] Everything I know about the metabolic health market: GLP-1 tailwind, clinical follow-up vs. 'ask forgiveness', compounding economics</title>
       <link>https://www.secondopinion.media/everything-i-know-about-the-metabolic-health-market/</link>
