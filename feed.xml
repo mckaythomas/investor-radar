@@ -4,7 +4,55 @@
     <title>Investor Radar — Conversation Briefing</title>
     <link>https://github.com/mckaythomas/investor-radar</link>
     <description>A two-minute scan of the people, claims and events moving health tech, AI and venture conversations. Each item explains the read, who is talking, what sparked it and why it matters now.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 15:05:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:06:00 GMT</lastBuildDate>
+    <item>
+      <title>[Jon Lensing / OpenLoop] The healthcare superconsumer: patients arrive with data, and the gap is clinical action</title>
+      <link>https://lnkd.in/p/gmb6jzu7</link>
+      <pubDate>Thu, 10 Dec 2026 14:30:00 GMT</pubDate>
+      <description>Lensing (OpenLoop co-founder/CEO): the most disruptive force in healthcare right now is the patient. People now show up with three months of sleep data, self-ordered lab panels, and an AI summary of their symptoms; the clinician's job shifts from gatekeeper to interpreter. His key point is the stuck point: after the wearable flags an irregular heartbeat or a blood test comes back high, most people don't know what to do next - closing the gap between what people know about their health and what they can do about it is the industry's biggest opportunity. OpenLoop serves over a million patients a month (company-reported), many arriving right after the wearable alert or lab result. Dead-center Felt thesis: consumer curiosity turning into clinical action.</description>
+    </item>
+    <item>
+      <title>[Zachariah Reitano / Ro] Ro announces $2B from General Catalyst's Customer Value Fund to fund patient acquisition</title>
+      <link>https://www.linkedin.com/pulse/2b-funding-from-general-catalyst-zachariah-reitano-uulhe/</link>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Reitano (Ro co-founder/CEO) announced $2B in funding from General Catalyst's Customer Value Fund. His framing: 'CVF funds the growth. Our equity funds the platform' - every dollar of equity not spent acquiring patients goes into the care system itself. Ro CFO Aron Susman's version: 'You'd never sell part of your company to stock your shelves. You'd borrow, because you know the products will sell.' Company-reported claims: Ro has helped 1% of the US population and is the largest provider of GLP-1s in the country. Relevance: this is the Borrowed Time structure at scale - non-dilutive capital against durable cohorts and efficient GTM instead of equity for CAC. Source flags: company announcement; the $2B is a customer-value financing facility, not a priced equity round; cohort and patient figures are Ro's own.</description>
+    </item>
+    <item>
+      <title>[Matt Pavelle / Doctronic] Pavelle's read of the FSMB AI draft: earned autonomy, shared accountability, two open questions</title>
+      <link>https://lnkd.in/p/gsiNmY2c</link>
+      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Pavelle read all 50 pages of the FSMB draft report on regulating AI in the practice of medicine (released Dec 8; comments open through Feb 3). What he likes: (1) 'Autonomy should be earned, not granted at launch' - matches Doctronic's Utah program, where a physician reviews every renewal in Phase 1 and the AI gains independence as it meets state-approved benchmarks; (2) responsibility tied to control - accountability shared among developers, deploying organizations, and licensees rather than dumped on physicians (Doctronic carries AI malpractice insurance); (3) supervision that scales; (4) honesty about access - 'the realistic alternative to an AI tool may be no care at all' for shortage-area patients. His open questions for the comment period: earned autonomy has thresholds but no timelines ('a resident knows when residency ends'), and the draft leaves general-purpose chatbots for later study even as it cites Pew data that 25% of US adults already use them for symptoms - so regulated tools carry the full framework while disclaiming chatbots sit outside it. He points to FDA's August discussion paper on generative AI (a discussion paper, not guidance) as useful scaffolding. Doctronic will submit comments. Source flag: Pavelle is directly regulated by this framework and argues from that seat.</description>
+    </item>
+    <item>
+      <title>[Tom Hale / Oura] ARPA-H picks Oura as primary wearable partner for its agentic AI cardiovascular program</title>
+      <link>https://lnkd.in/p/g3CkxkeR</link>
+      <pubDate>Wed, 09 Dec 2026 22:00:00 GMT</pubDate>
+      <description>Hale (Oura CEO) announced ARPA-H has selected Oura as the primary wearable partner for ADVOCATE (Agentic AI-Enabled Cardiovascular Care Transformation), a program to develop and evaluate clinical AI for cardiovascular care starting with heart failure. With Wake Forest University School of Medicine, Oura's CONDUIT-HF study will test whether changes in Oura Ring data are linked to fluid buildup in people with heart failure - the first step toward wearable data giving care teams a useful signal between appointments. Relevance: the wearable-to-clinical-AI pipeline getting federal program validation is the arc Felt is built on. Source flag: company announcement of a government program selection; scope and terms not independently verified here.</description>
+    </item>
+    <item>
+      <title>[Mario Amaro / Cline] 2027 predictions: multi-player clinical AI, the screenless EHR, open-weight HIPAA guidance</title>
+      <link>https://lnkd.in/p/gWW-94TV</link>
+      <pubDate>Wed, 09 Dec 2026 18:00:00 GMT</pubDate>
+      <description>Amaro (Cline CEO) says his 2026 predictions went 3 for 3: first AI doctor pilot (Doctronic in Utah), health systems training their own models (Mayo Clinic's SLM), and agentic environments for clinical AI (he counts his own ClineOS alongside Google Health and ChatGPT Health). For 2027: (1) healthcare AI goes multi-player - multiple clinical and non-clinical AIs from different departments collaborating, versus today's single-player CDS tools and scribes; (2) the EHR becomes screenless - teams stop logging in to treat and manage care; (3) first guidance on using open-weight local models with PHI lands Q3-Q4 2027. Source flags: ClineOS is his product, and prediction 3 cites no announced HHS rulemaking - treat as speculation.</description>
+    </item>
+    <item>
+      <title>[Steven Zecola / THCB] The new Congress should 'do no harm': cut administrative costs first, then expand coverage</title>
+      <link>https://thehealthcareblog.com/blog/2026/12/07/the-new-congress-should-do-no-harm-with-healthcare-legislation/</link>
+      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
+      <description>Zecola's two-phase proposal for the new Congress: phase one, reduce administrative cost through industry-wide standardization of billing, claims processing, and related functions; phase two, use the realized savings to expand coverage for the uninsured. His numbers, citing the CMS National Healthcare Expenditure fact sheet: healthcare is about 18% of US economic output and projected to exceed 20% by 2032; total spending passed $5 trillion in 2024, more than $15,000 per person; federal, state and local governments account for roughly 47% of spending and employers about 18%. His argument against leading with Medicare for All or other universal plans: they expand access but add cost to an already strained system. Opinion/proposal piece.</description>
+    </item>
+    <item>
+      <title>[Eric Topol / Ground Truths] Math and computer science have been upended - is medicine vulnerable?</title>
+      <link>https://erictopol.substack.com/p/math-and-computer-science-have-been</link>
+      <pubDate>Sat, 05 Dec 2026 15:00:00 GMT</pubDate>
+      <description>Topol's 'gradually, then suddenly' argument, built around his interview with Steven Strogatz (co-author of Big Math): AI is upending mathematics now, with physics, cryptography and biology showing the same pattern, and medicine is plausibly next via the Bitter Lesson. He opens with Regina Barzilay's deep-learning model that predicted 5-year breast cancer risk from 250,000 mammograms - now 'a commercial product that isn't being used.' His own case to Strogatz: at least certain aspects of medicine will be subject to radical change. Format note for subscribers: the Strogatz interview is posted as excerpts and clips, not one full recording.</description>
+    </item>
+    <item>
+      <title>[Matthew Holt / THCB] The inexorable efficiency of private health plans</title>
+      <link>https://thehealthcareblog.com/blog/2026/12/04/the-inexorable-efficiency-of-private-health-plans/</link>
+      <pubDate>Thu, 04 Dec 2026 15:00:00 GMT</pubDate>
+      <description>Holt's counter to the 'government couldn't possibly run health care efficiently' line now filling his feed with Medicare for All politically live: his own experience as a Cigna member. After a year that included a TAVR heart procedure and rotator cuff repair, he walks through Cigna's handling of his post-surgery physical therapy as his exhibit on how efficiently the vaunted private sector actually runs. Opinion piece built on one patient's (the author's) anecdote; a counterweight read, not a systematic comparison.</description>
+    </item>
     <item>
       <title>[Halle Tecco] A recap of 2026 digital health exits: 12 acquisitions, zero IPOs, 14 new unicorns</title>
       <link>https://halletecco.substack.com/p/a-recap-of-2026-digital-health-exits</link>
@@ -15,7 +63,7 @@
       <title>[Second Opinion] State medical boards zoom in on AI doctors: FSMB draft guidance expected Tuesday</title>
       <link>https://www.secondopinion.media/round-up-2026-12-05/</link>
       <pubDate>Sun, 06 Dec 2026 15:30:00 GMT</pubDate>
-      <description>Second Opinion (Christina Farr) reports the Federation of State Medical Boards will issue draft guidance on Tuesday (Dec 8) on how state medical boards should oversee AI doctors; public comment will be open and final guidance is due in the spring. The FSMB confirmed the draft to Second Opinion but declined to discuss content; the substance (boards and the doctors they license should oversee AI deployments, support for state AI sandboxes) comes from three unnamed people with knowledge of the document. This is a draft not yet published, so it is not a rule. Also in the roundup per its teaser: the DEA telehealth rule for controlled substances, a Judy Faulkner profile, and K Health CEO Ran Shaul on who drives healthcare AI. Only the RSS intro was read; the teaser items are unreviewed. Check the FSMB draft text once posted before relying on any detail.</description>
+      <description>Second Opinion (Christina Farr) reports the Federation of State Medical Boards will issue draft guidance on Tuesday (Dec 8) on how state medical boards should oversee AI doctors; public comment will be open and final guidance is due in the spring. The FSMB confirmed the draft to Second Opinion but declined to discuss content; the substance (boards and the doctors they license should oversee AI deployments, support for state AI sandboxes) comes from three unnamed people with knowledge of the document. This is a draft not yet published, so it is not a rule. Also in the roundup per its teaser: the DEA telehealth rule for controlled substances, a Judy Faulkner profile, and K Health CEO Ran Shaul on who drives healthcare AI. Only the RSS intro was read; the teaser items are unreviewed. Check the FSMB draft text once posted before relying on any detail. UPDATE Dec 10, 2026: The draft is out. FSMB posted the Workgroup's draft report and preliminary recommendations on Dec 8 (report: fsmb.org/ai/ai-workgroup-report; press release on fsmb.org). Public comment runs through February 3, 2027; final recommendations go to the FSMB House of Delegates in April 2027. The framework: when AI performs a task that would constitute the practice of medicine if a person did it, the same patient protections as licensure apply - demonstrated competence, clear accountability, and a named accountable licensee. Autonomy is earned: FDA review where applicable, then supervised use, then independent evaluation, then listing on a shared national registry for that specific clinical task. States keep deployment authority; boards oversee licensees and handle complaints rather than approving tools, apart from approving sandbox pilots. The draft also calls for ongoing surveillance with adverse-event and near-miss reporting. Still a draft, not adopted FSMB policy.</description>
     </item>
     <item>
       <title>[Second Opinion] Everything I know about the metabolic health market: GLP-1 tailwind, clinical follow-up vs. 'ask forgiveness', compounding economics</title>
