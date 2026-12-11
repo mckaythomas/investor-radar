@@ -4,7 +4,47 @@
     <title>Investor Radar — Conversation Briefing</title>
     <link>https://github.com/mckaythomas/investor-radar</link>
     <description>A two-minute scan of the people, claims and events moving health tech, AI and venture conversations. Each item explains the read, who is talking, what sparked it and why it matters now.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 15:06:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:03:02 GMT</lastBuildDate>
+    <item>
+      <title>[Oliver Kharraz / THCB] Zocdoc wants to open more doors to care rather than own one</title>
+      <link>https://thehealthcareblog.com/blog/2026/12/11/its-time-to-stop-trying-to-own-the-front-door-to-care-and-start-opening-them-all/</link>
+      <guid isPermaLink="true">https://thehealthcareblog.com/blog/2026/12/11/its-time-to-stop-trying-to-own-the-front-door-to-care-and-start-opening-them-all/</guid>
+      <pubDate>Fri, 11 Dec 2026 06:00:00 GMT</pubDate>
+      <description>Zocdoc founder and CEO Oliver Kharraz argues that patients start in different places, while outdated network lists and scheduling friction can keep them from bookings even when clinics have unused capacity. The Care Access Network offers Zocdoc’s booking infrastructure through third-party platforms, rather than requiring patients to start on Zocdoc.com. The pitch to providers: connect once to distribute in-network availability across multiple channels. This is the CEO’s account of his own company’s strategy, not an independent assessment of network performance.</description>
+    </item>
+    <item>
+      <title>[Second Opinion] 2027 predictions: consumer brands as digital-health buyers</title>
+      <link>https://www.secondopinion.media/healthcare-in-2027-what-comes-next-according-to-the-people-building-it/</link>
+      <guid isPermaLink="true">https://www.secondopinion.media/healthcare-in-2027-what-comes-next-according-to-the-people-building-it/</guid>
+      <pubDate>Thu, 10 Dec 2026 20:09:20 GMT</pubDate>
+      <description>Christina Farr’s roundup asks operators to make specific calls for 2027. In the accessible section, Bridge co-founder and CEO Keaton Bedell predicts consumer brands will outspend health systems and payers on digital-health services acquisitions by total deal value. His argument: brands already have the customer relationship, and care delivery gives people another reason to stay with them. Bedell says Bridge is hearing from more consumer brands, an anecdotal signal from an interested operator. The other forecast topics appear in the preview, but their detailed arguments were not available. These are forecasts, not announced deals or policy changes.</description>
+    </item>
+    <item>
+      <title>[Rula Health] Therapy app adds an AI tool that can draw on work from sessions</title>
+      <link>https://www.prnewswire.com/news-releases/rula-health-launches-mobile-app-to-extend-support-between-therapy-sessions-302961193.html</link>
+      <guid isPermaLink="true">https://www.prnewswire.com/news-releases/rula-health-launches-mobile-app-to-extend-support-between-therapy-sessions-302961193.html</guid>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
+      <description>Rula announced a patient app with tools for managing care and a phased rollout of features for use between therapy appointments. Those features include provider-shared session takeaways and exercises. Thread, a conversational AI tool, can draw on those materials to help patients reflect and prepare topics for their next session. Rula says it is not a clinician or a replacement for therapy, and access varies. The product distinction is linking the chat to what patients are doing with their therapist rather than giving them a blank chat box. Company announcement, not outcome evidence.</description>
+    </item>
+    <item>
+      <title>[Golam Morshed / THCB] When the quality checklist takes time from the patient</title>
+      <link>https://thehealthcareblog.com/blog/2026/12/10/measuring-care-is-not-the-same-as-giving-it-and-the-measures-are-starting-to-win/</link>
+      <guid isPermaLink="true">https://thehealthcareblog.com/blog/2026/12/10/measuring-care-is-not-the-same-as-giving-it-and-the-measures-are-starting-to-win/</guid>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 GMT</pubDate>
+      <description>Morshed describes a diabetes clinic with excellent quality scores where the visit checklist still missed why one patient’s condition was worsening: she could not afford a second medication. His argument is that claims-based scores can reward documentation while missing barriers that decide whether care happens. He credits checklists for catching missed screening and proposes paying for the staff who do pre-visit planning, accepting appropriate chart evidence, and using fewer measures tied to outcomes. This is an opinion essay, not a description of an adopted policy.</description>
+    </item>
+    <item>
+      <title>[Owen Willis / Opal Ventures] Selling perioperative services instead of software</title>
+      <link>https://lnkd.in/p/g_gCHeAN</link>
+      <guid isPermaLink="true">https://lnkd.in/p/g_gCHeAN</guid>
+      <description>Willis argues that startups can use AI internally to run a clinical service under a contract rather than ask a hospital to train its staff on a new tool. He cites Opal portfolio company Orchestra Health, which takes over work before surgery. He says this can free nursing time and increase operating room throughput, but gives no margin or throughput figures. In the discussion, Vipul Patel raises data handoff and transition terms if a vendor exits; Stephen Ufomba points out that staffing and failure accountability now fall to the vendor. Willis is an investor in the example.</description>
+    </item>
+    <item>
+      <title>[Nikhil Krishnan / Out-of-Pocket] CVS GLP-1 analysis: medical spending fell, but drug costs outweighed the difference</title>
+      <link>https://lnkd.in/p/gmV4HMus</link>
+      <guid isPermaLink="true">https://lnkd.in/p/gmV4HMus</guid>
+      <description>Krishnan sees a path to lower net costs if drug prices fall. The underlying CVS Health analysis of commercially insured Aetna members reported that adherent GLP-1 users in the year-three comparison had $13,000 lower medical spending and $20,300 higher net pharmacy spending per member than matched non-users, a net increase of $7,300. The comparisons were observational and matched separately at each follow-up, not one cohort tracked across all three results. They do not establish causality or show savings at the prices studied. Primary paper: https://www.cvshealth.com/content/dam/enterprise/cvs-enterprise/pdfs/2026/GLP1_Whitepaper.pdf</description>
+    </item>
     <item>
       <title>[Jon Lensing / OpenLoop] The healthcare superconsumer: patients arrive with data, and the gap is clinical action</title>
       <link>https://lnkd.in/p/gmb6jzu7</link>
