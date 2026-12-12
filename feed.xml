@@ -4,7 +4,26 @@
     <title>Investor Radar — Conversation Briefing</title>
     <link>https://github.com/mckaythomas/investor-radar</link>
     <description>A two-minute scan of the people, claims and events moving health tech, AI and venture conversations. Each item explains the read, who is talking, what sparked it and why it matters now.</description>
-    <lastBuildDate>Fri, 11 Dec 2026 15:03:02 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 15:02:33 GMT</lastBuildDate>
+    <item>
+      <title>[Vahid Asimi / Heal Capital] What can specialist health services do that a general agent cannot?</title>
+      <link>https://vahidasimi.substack.com/p/magic-is-the-new-threshold</link>
+      <guid isPermaLink="true">https://vahidasimi.substack.com/p/magic-is-the-new-threshold</guid>
+      <description>Heal Capital investor Vahid Asimi argues that patient-side agents will absorb much of the information and paperwork layer. His test for a specialist company: can it deliver something a general agent cannot copy, and does that change what happens to the patient? He uses handoffs among clinics, insurers, pharmacies and labs to explain why data access is only part of the problem. His marketplace-versus-acquisition scenarios are predictions, not a report of what those systems can do today.</description>
+    </item>
+    <item>
+      <title>[Nikita Singareddy / Waiting Room] The difference between explaining an incentive and deciding what to build</title>
+      <link>https://waitingroom.substack.com/p/against-reward-against-incentive</link>
+      <guid isPermaLink="true">https://waitingroom.substack.com/p/against-reward-against-incentive</guid>
+      <description>Fortuna Health co-founder Nikita Singareddy returned to her newsletter after three years and shared the essay on LinkedIn. She argues that incentives help explain why healthcare businesses form around payment rules, but they do not decide what is worth building. She uses Werner Herzog’s Fitzcarraldo and the early Disney business to make the case for pursuing something before the rewards are obvious. This is a founder essay, not a proposed payment reform.</description>
+    </item>
+    <item>
+      <title>[Second Opinion] Jan. 7 panel: who audits health-system AI after launch?</title>
+      <link>https://www.secondopinion.media/whos-auditing-the-ai-models-that-health-systems-are-leveraging/</link>
+      <guid isPermaLink="true">https://www.secondopinion.media/whos-auditing-the-ai-models-that-health-systems-are-leveraging/</guid>
+      <pubDate>Fri, 11 Dec 2026 18:02:47 GMT</pubDate>
+      <description>This is a webinar announcement, not an audit or a new rule. Christina Farr will host Boston Children’s Hospital innovation chief John Brownstein, Protege chief scientific officer Engy Ziedan, and Lightspeed partner Brenton Fargnoli on Jan. 7, 2027, 2–3 p.m. ET. The agenda asks who should evaluate both vendor and in-house models, what an independent audit should test across patient groups, and who should watch for performance drift after deployment.</description>
+    </item>
     <item>
       <title>[Oliver Kharraz / THCB] Zocdoc wants to open more doors to care rather than own one</title>
       <link>https://thehealthcareblog.com/blog/2026/12/11/its-time-to-stop-trying-to-own-the-front-door-to-care-and-start-opening-them-all/</link>
