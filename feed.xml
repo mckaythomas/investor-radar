@@ -4,7 +4,26 @@
     <title>Investor Radar — Conversation Briefing</title>
     <link>https://github.com/mckaythomas/investor-radar</link>
     <description>A two-minute scan of the people, claims and events moving health tech, AI and venture conversations. Each item explains the read, who is talking, what sparked it and why it matters now.</description>
-    <lastBuildDate>Sat, 12 Dec 2026 15:02:33 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 14:58:55 GMT</lastBuildDate>
+    <item>
+      <title>[Morgan Cheatham / Breyer Capital] Soley says FDA cleared it to start an AML trial</title>
+      <link>https://soleytherapeutics.com/soley-therapeutics-presents-data-at-ash-2026-on-stx-0801-highlighting-multi-pathway-activity-and-combination-therapy-synergy-in-aml-and-announces-fda-ind-clearance/</link>
+      <guid isPermaLink="true">https://soleytherapeutics.com/soley-therapeutics-presents-data-at-ash-2026-on-stx-0801-highlighting-multi-pathway-activity-and-combination-therapy-synergy-in-aml-and-announces-fda-ind-clearance/</guid>
+      <description>Breyer Capital investor Morgan Cheatham pointed to Soley Therapeutics as a test of whether drug discovery based on how living cells respond can produce viable drug candidates. Soley said on Dec. 12 that FDA cleared the investigational new drug application for STX-0801, an oral candidate for acute myeloid leukemia, and that it plans to start Phase 1 in early 2027. The ASH results were preclinical. Clearance allows clinical testing; it is not approval to market the drug or evidence it works in patients.</description>
+    </item>
+    <item>
+      <title>[Second Opinion] Molina puts a number on behavioral health costs</title>
+      <link>https://www.secondopinion.media/round-up-2026-12-11/</link>
+      <guid isPermaLink="true">https://www.secondopinion.media/round-up-2026-12-11/</guid>
+      <pubDate>Sat, 12 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Second Opinion’s Ruth Reader asks why behavioral health has become harder for insurers to budget for. At its May 2026 Investor Day, Molina said members with a behavioral health diagnosis made up 25% of its membership and drove 45% of costs. That is a comparison across member groups, not a claim that behavioral health treatment accounts for 45% of spending. The newsletter also notes executive departures at several insurers without drawing a causal link.</description>
+    </item>
+    <item>
+      <title>[Farhang Dehzad / Omi Health] Clinical transcription benchmark counts medical-term mistakes separately</title>
+      <link>https://omi.health/medical-2/</link>
+      <guid isPermaLink="true">https://omi.health/medical-2/</guid>
+      <description>Omi founder Farhang Dehzad introduced Omi Medical 2, an API for clinical dictation and conversations. The company’s evaluation separates medical-term mistakes from overall word errors and includes noisy audio and overlapping speakers. Omi reports 33 milliseconds from end of speech to final text at the 95th percentile for live conversations. These are vendor-run benchmark results, not independent clinical validation.</description>
+    </item>
     <item>
       <title>[Vahid Asimi / Heal Capital] What can specialist health services do that a general agent cannot?</title>
       <link>https://vahidasimi.substack.com/p/magic-is-the-new-threshold</link>
