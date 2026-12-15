@@ -4,7 +4,27 @@
     <title>Investor Radar — Conversation Briefing</title>
     <link>https://github.com/mckaythomas/investor-radar</link>
     <description>A two-minute scan of the people, claims and events moving health tech, AI and venture conversations. Each item explains the read, who is talking, what sparked it and why it matters now.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 15:06:44 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:01:07 GMT</lastBuildDate>
+    <item>
+      <title>[Oura / Counsel Health] Oura closes the $625M Counsel Health deal, and Halle Tecco reads it as a front-door land grab</title>
+      <link>https://www.medtechdive.com/news/oura-closes-acquisition-of-counsel-health/877234/</link>
+      <guid isPermaLink="true">https://www.medtechdive.com/news/oura-closes-acquisition-of-counsel-health/877234/</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Oura says it has closed its $625 million acquisition of Counsel Health, the virtual primary care company built around an AI chatbot with physicians on tap, first announced in November. Executive chairman David Shuman framed the deal as turning wearable insights into clinical decisions to deepen engagement and member lifetime value; CEO Tom Hale told CNBC the deal was negotiated while Oura's postponed IPO waited out market volatility. Halle Tecco, writing from a Columbia Business School case study with Oura's first chief medical officer Ricky Bloomfield, frames why everyone wants this door: 50-plus tracked metrics, 42 billion hours of biometric data, and members who wear the ring 23 hours a day. The reactive-care incumbents start from episodic contact; Oura starts from a daily relationship. Watch whether the clinical expansion changes what "continuous care" claims are worth in pitches.</description>
+    </item>
+    <item>
+      <title>[Doctronic / HRSA] Federal projections show the physician shortage tripling by 2039; Utah's AI renewal pilot is one live answer</title>
+      <link>https://commerce.utah.gov/ai/regulatory-relief/authorized-pilots/doctronic/</link>
+      <guid isPermaLink="true">https://commerce.utah.gov/ai/regulatory-relief/authorized-pilots/doctronic/</guid>
+      <description>A Doctronic cofounder's post put HHS's HRSA workforce projections back in circulation: the US was short roughly 64,000 physicians in 2024, heading to about 208,000 by 2039, with the gap concentrated in primary care and rural areas, while demand grows about 18% and supply about 6%. His argument: give doctors back the hours lost to charting, citing a study finding 5.8 EHR hours per 8 hours of scheduled patient time. Doctronic runs Utah's state-authorized pilot letting its AI handle prescription renewals, announced in January and running under Utah's regulatory relief program; the claim that a reviewing physician agrees with the AI's renewal recommendation 97% of the time is company-reported. The HRSA numbers are the federal projection series, not the company's.</description>
+    </item>
+    <item>
+      <title>[FDA 503A] FDA proposes adding melatonin and 5-HTP to the compounding list while keeping popular peptides off it</title>
+      <link>https://www.federalregister.gov/documents/2026/12/15/2026-25439/amendments-to-the-final-rule-regarding-the-list-of-bulk-drug-substances-that-can-be-used-to-compound</link>
+      <guid isPermaLink="true">https://www.federalregister.gov/documents/2026/12/15/2026-25439/amendments-to-the-final-rule-regarding-the-list-of-bulk-drug-substances-that-can-be-used-to-compound</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Peptide chatter on healthcare LinkedIn this week (OpenLoop CEO Jon Lensing among others) describes an HHS "pathway" for compounding six peptides. The primary text is narrower and still unsettled. What exists today is an HHS temporary enforcement discretion policy for six peptide bulk substances with about 10 conditions, which approves nothing and does not bind states (Kentucky already prohibits the compounding). What published today is an FDA proposed rule (91 FR 82916, Docket FDA-2018-N-4845) that would add only melatonin and oxitriptan (5-HTP), both oral, to the 503A Bulks List, and would leave off AOD-9604, CJC-1295, ipamorelin, kisspeptin-10, Ta1, ibutamoren and enclomiphene. This is a proposal, not an adopted rule; comments close February 16, 2027. Anyone planning a peptide program around "HHS opened the door" is planning around a draft.</description>
+    </item>
     <item>
       <title>[THCB] Stock exchanges go 23/5 while the doctor's office keeps bankers' hours</title>
       <link>https://thehealthcareblog.com/blog/2026/12/14/the-always-on-economy-misses-health-care/</link>
