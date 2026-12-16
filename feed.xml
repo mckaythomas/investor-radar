@@ -4,7 +4,35 @@
     <title>Investor Radar — Conversation Briefing</title>
     <link>https://github.com/mckaythomas/investor-radar</link>
     <description>A two-minute scan of the people, claims and events moving health tech, AI and venture conversations. Each item explains the read, who is talking, what sparked it and why it matters now.</description>
-    <lastBuildDate>Tue, 15 Dec 2026 15:01:07 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:00:17 GMT</lastBuildDate>
+    <item>
+      <title>[Niranjan Seshadri] OpenAI's November usage policy quietly moved the line for health AI builders</title>
+      <link>https://nseshadri.substack.com/p/openai-changed-the-rules-for-health</link>
+      <guid isPermaLink="true">https://nseshadri.substack.com/p/openai-changed-the-rules-for-health</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Niranjan Seshadri (MD/JD) reads OpenAI's revised usage policy, published October 21 and effective November 20, and finds the health-relevant changes go beyond what OpenAI's own help-center notice flags. His comparison against the prior version: the medical-advice rule now binds the company building the tool, not just whoever gives the advice; human review now covers more of what the software does for a patient; a ban on claiming professional credentials is new. His sharper point: OpenAI and Anthropic both sell consumer health features, and neither has said how those features meet the rules they set for builders. OpenAI's notice describes the update as clarifications for high-stakes uses, with no health-care mention. Seshadri's reading is analysis, not OpenAI's own framing, but the policy text he cites is public. Any care-delivery product built on these models should know where this boundary now sits.</description>
+    </item>
+    <item>
+      <title>[THCB] The $240 gap on the GLP-1 shelf: cash Wegovy at $299, compounded semaglutide at $59</title>
+      <link>https://thehealthcareblog.com/blog/2026/12/15/the-240-gap-you-can-now-shop-for-a-glp-1-like-anything-else/</link>
+      <guid isPermaLink="true">https://thehealthcareblog.com/blog/2026/12/15/the-240-gap-you-can-now-shop-for-a-glp-1-like-anything-else/</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+      <description>John Samaras, who runs the GLP Chart cash-price index, notes the cheapest branded Wegovy now sits at $299 a month in cash on public pages while pharmacies pay at least $1,302 to acquire that same month by his reading of CMS's August acquisition-cost file. Next to it on the same shelf: compounded semaglutide at $59 a month plus a $199 yearly membership, a $240 monthly gap that is the first thing a shopper sees, with FDA's standing caveat that compounded drugs are not FDA approved. His ask is narrow: price tags should show the all-in monthly number and say plainly which product is which. Self-interested source (he sells the index), but the prices he cites are posted and checkable. Pairs with yesterday's item on FDA's 503A compounding proposal.</description>
+    </item>
+    <item>
+      <title>[THCB] The $100 billion argument: idle specialist capacity is a market failure health systems could monetize</title>
+      <link>https://thehealthcareblog.com/blog/2026/12/16/the-100-billion-nobodys-chasing/</link>
+      <guid isPermaLink="true">https://thehealthcareblog.com/blog/2026/12/16/the-100-billion-nobodys-chasing/</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Steven Goodman at The Health Care Blog makes the business case that large health systems are sitting on unpriced capacity, overnight radiology coverage, intensivists watching 12 ICU beds who could safely cover 40, while rural hospitals close (Chartis counts 206 closures since 2010, 417 more vulnerable). He frames the constraint as licensing, credentialing and payment, not people or capital, and points at the funding backdrop: the 2025 reconciliation law's roughly $911 billion in projected Medicaid cuts over a decade and the $50 billion Rural Health Transformation Program, whose second $10 billion round went to states November 9. Opinion piece; figures are the author's cited sources. Worth a read for anyone selling infrastructure into systems that think of this as charity rather than margin.</description>
+    </item>
+    <item>
+      <title>[Nikhil Krishnan] If BPC-157 really works, why has no pharma company turned it into a real drug?</title>
+      <link>https://www.linkedin.com/posts/thinkboi_real-q-if-bpc-157-really-works-why-doesn-activity-7537652192036696064-m5BG</link>
+      <guid isPermaLink="true">https://www.linkedin.com/posts/thinkboi_real-q-if-bpc-157-really-works-why-doesn-activity-7537652192036696064-m5BG</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Nikhil Krishnan asks the peptide market's uncomfortable question in one line: if BPC-157 really works, why has no pharma company run it through actual drug development? The timing is pointed, landing the same week FDA proposed keeping BPC-class peptides and six other popular substances off the 503A compounding list while HHS's temporary enforcement discretion keeps six peptides available under conditions. The unpatentable-natural-substance answer is the usual reply, and it is also the reason the evidence base stays thin.</description>
+    </item>
     <item>
       <title>[Oura / Counsel Health] Oura closes the $625M Counsel Health deal, and Halle Tecco reads it as a front-door land grab</title>
       <link>https://www.medtechdive.com/news/oura-closes-acquisition-of-counsel-health/877234/</link>
