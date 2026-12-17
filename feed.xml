@@ -4,7 +4,56 @@
     <title>Investor Radar — Conversation Briefing</title>
     <link>https://github.com/mckaythomas/investor-radar</link>
     <description>A two-minute scan of the people, claims and events moving health tech, AI and venture conversations. Each item explains the read, who is talking, what sparked it and why it matters now.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 15:00:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:02:06 GMT</lastBuildDate>
+    <item>
+      <title>[Ellipsis Health] CVS Health Ventures and Salesforce co-lead $70M for AI that follows up between visits</title>
+      <link>https://www.businesswire.com/news/home/20261217064709/en/Ellipsis-Health-Raises-%2470-Million-Series-B-to-Build-the-AI-Clinical-Operating-System-for-Continuous-Care</link>
+      <guid isPermaLink="true">https://www.businesswire.com/news/home/20261217064709/en/Ellipsis-Health-Raises-%2470-Million-Series-B-to-Build-the-AI-Clinical-Operating-System-for-Continuous-Care</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Ellipsis Health announced a $70 million Series B co-led by CVS Health Ventures and Salesforce, with Khosla Ventures among the participants. Its Sage system calls or texts patients about missed care and escalates issues to clinical teams. The company acquired Kouper Health in November, adding EHR integrations and a way to match patient records across encounters. CEO Mainul Mondal says the money will expand outreach and fund new workflows with clinical oversight. The interesting move is from reaching people by phone to tracking what happens next in the clinical record. Deployment figures come from the company, not an independent outcome study.</description>
+    </item>
+    <item>
+      <title>[Vakili &amp; Califf] A clinical task isn't the same thing as a clinician's job</title>
+      <link>https://fortune.com/2026/12/17/ai-doctor-fallacy-medical-boards-fda-califf-vakili/</link>
+      <guid isPermaLink="true">https://fortune.com/2026/12/17/ai-doctor-fallacy-medical-boards-fda-califf-vakili/</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>UpDoc CEO Sharif Vakili brought his Fortune essay with former FDA Commissioner Robert Califf to LinkedIn. They welcome independent evidence and accountability for autonomous tools, but argue that software should be evaluated for a defined clinical task while people and organizations remain answerable for how it is used. Califf advises UpDoc, and the essay is their argument, not the FDA's. The FSMB workgroup's Dec. 8 draft proposes FDA review where applicable, supervised use, independent assessment, task-specific registry listing and named clinical oversight. It does not propose licensing software. Comments are due Feb. 3, 2027, before planned House of Delegates consideration in April. These are draft recommendations, with no effective or compliance date.</description>
+    </item>
+    <item>
+      <title>[DiMe / OpenLoop] A practical AI governance guide starts with who owns the risk</title>
+      <link>https://dimesociety.org/healthcare-ai-governance-field-guide/</link>
+      <guid isPermaLink="true">https://dimesociety.org/healthcare-ai-governance-field-guide/</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>OpenLoop co-founder Jon Lensing pointed LinkedIn readers to the Digital Medicine Society's new field guide. The first release helps healthcare organizations define the use case, assign an owner, choose controls that match the risk and document when to reassess. That is the useful distinction for vendors: proving a capability is different from showing a customer who will monitor and act on its failures. DiMe lists guides for ongoing performance and sustainable integration for spring 2027; they are not in this release. This is a voluntary industry resource, not a new FDA rule.</description>
+    </item>
+    <item>
+      <title>[N47] SuperDial's $38.5M round is a bet on getting an answer from the payer, by whatever channel works</title>
+      <link>https://www.n47.com/insights/investing-in-the-communication-backbone-of-american-healthcare</link>
+      <guid isPermaLink="true">https://www.n47.com/insights/investing-in-the-communication-backbone-of-american-healthcare</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <description>N47's Matthew Cowan, Vivian Cheng and Colton Dempsey explain why they led the equity portion of SuperDial's $38.5 million Series B equity-and-debt financing. SignalFire participated and Customers Bank supplied venture debt; the split was not disclosed. The product uses digital sources first, calls when necessary and returns structured results to the billing team's existing system. In N47's view, knowing which payer channel works for which task is harder to reproduce than the voice agent itself. Direct exchanges between provider and payer agents are the next bet, not a replacement for today's phone and portal work. N47 is the lead investor, so treat its competitive assessment as the investment thesis.</description>
+    </item>
+    <item>
+      <title>[Matthew Holt / Firefly] What changes when the primary care team is part of the health plan</title>
+      <link>https://thehealthcareblog.com/blog/2026/12/17/concierge-care-for-all-podcast-4-fay-rotenberg-firefly-health/</link>
+      <guid isPermaLink="true">https://thehealthcareblog.com/blog/2026/12/17/concierge-care-for-all-podcast-4-fay-rotenberg-firefly-health/</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Firefly co-founder Fay Rotenberg tells Matthew Holt why the team started outside a hospital system and designed around an ongoing patient relationship instead of the billable visit. The model combines chat and virtual primary care, a patient management system, specialty partners and a plan that bears financial responsibility for downstream care. Included Health has acquired Firefly and says its combined plan offering for self-insured employers is set for Jan. 1, 2028. This is a transcript about what Firefly built, not news that the new plan is already live.</description>
+    </item>
+    <item>
+      <title>[Matthew Holt / Liza Health] Iora's founder tries to bring the between-visit work into the care model</title>
+      <link>https://thehealthcareblog.com/blog/2026/12/17/concierge-care-for-all-podcast-3-rushika-fernandopulle-liza-health/</link>
+      <guid isPermaLink="true">https://thehealthcareblog.com/blog/2026/12/17/concierge-care-for-all-podcast-3-rushika-fernandopulle-liza-health/</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Rushika Fernandopulle tells Matthew Holt how leaving academic medicine led to Iora's relationship-based primary care model, then explains what he is trying at Liza Health: use AI to stay in touch with patients and support the care team between appointments. The useful contrast with Holt's Firefly interview is where the work lives. Firefly built delivery and coverage together; Liza is trying to add ongoing support around the existing clinician relationship. This is the founder's account of the model, not an outcome comparison.</description>
+    </item>
+    <item>
+      <title>[Christina Farr / Sutter Health] A hospital CEO makes the case for fewer ER visits</title>
+      <link>https://www.secondopinion.media/podcast/why-a-hospital-ceo-wants-fewer-er-visits-warner-thomas-sutter-health/</link>
+      <guid isPermaLink="true">https://www.secondopinion.media/podcast/why-a-hospital-ceo-wants-fewer-er-visits-warner-thomas-sutter-health/</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+      <description>In Farr's Lifers interview, Sutter CEO Warner Thomas describes why he wants patients to have alternatives to using the ER as their primary care front door. The useful companion example is Sutter's remote hypertension program: Thomas discusses blood-pressure control at about 42:43, and the ER argument starts at 46:16. He also discusses spreading digital tools through Sutter's planned combination with Allina. These are the operator's account and plans; the podcast notes do not provide a comparison group for the hypertension figure.</description>
+    </item>
     <item>
       <title>[Niranjan Seshadri] OpenAI's November usage policy quietly moved the line for health AI builders</title>
       <link>https://nseshadri.substack.com/p/openai-changed-the-rules-for-health</link>
