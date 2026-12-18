@@ -4,7 +4,49 @@
     <title>Investor Radar — Conversation Briefing</title>
     <link>https://github.com/mckaythomas/investor-radar</link>
     <description>A two-minute scan of the people, claims and events moving health tech, AI and venture conversations. Each item explains the read, who is talking, what sparked it and why it matters now.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 15:02:06 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:00:44 GMT</lastBuildDate>
+    <item>
+      <title>[Reach Capital] Six layers under the clinical AI demo</title>
+      <link>https://www.reachcapital.com/resources/thought-leadership/clinical-ai-healthcare/</link>
+      <guid isPermaLink="true">https://www.reachcapital.com/resources/thought-leadership/clinical-ai-healthcare/</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Reach Capital's Jomayra Herrera and Caoimhe MacRunnels turned a dinner with health-system operators, founders and researchers into a map of what clinical AI depends on: data, expert judgment, evaluation, integration, permission and workforce. Their analogy is education: before a tutor could scale, schools needed the basic plumbing to get students logged into software. On LinkedIn, MacRunnels said Reach wants to meet early founders working on consented data, post-launch evaluation, governance for small clinics, liability and clinician training. This is an investment thesis and a sourcing signal, not evidence that autonomous care is ready for broad use.</description>
+    </item>
+    <item>
+      <title>[Tampa General / K Health] The virtual front door is meant to lead back to the same doctor</title>
+      <link>https://www.tgh.org/news/tgh-press-releases/2026/december/tgh-k-health-virtual-primary-care</link>
+      <guid isPermaLink="true">https://www.tgh.org/news/tgh-press-releases/2026/december/tgh-k-health-virtual-primary-care</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>K Health co-founder Ran Shaul recirculated the Tampa General partnership on LinkedIn and framed it around getting patients to a first visit sooner. The hospital's Dec. 3 announcement says the service is planned for early 2027, staffed by Tampa General Medical Group physicians, accessible through MyChart and integrated with Epic. AI is slated to prepare intake and help with documentation; patients should be able to return to the same physician. The access goal is a target, not a result. The design to watch is whether the virtual visit becomes part of a continuing relationship rather than a separate queue.</description>
+    </item>
+    <item>
+      <title>[Abridge / Thinking Machines] A real-time assistant demo makes silence part of the design</title>
+      <link>https://thinkingmachines.ai/news/inkling-interaction/</link>
+      <guid isPermaLink="true">https://thinkingmachines.ai/news/inkling-interaction/</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Abridge CEO Shiv Rao described an exploratory collaboration with Thinking Machines Lab: what would an assistant need to notice during a patient conversation, and how would it know when to stay out of the way? In the Inkling Interaction demo, the assistant briefs the clinician beforehand, listens and takes notes, and speaks when called on. The example is a prototype, not an Abridge clinical rollout or evidence of improved outcomes. The interface question is whether real-time help can earn its place in the room without becoming another interruption.</description>
+    </item>
+    <item>
+      <title>[Bertelsmann India Investments] Sugar.fit raises $17M for metabolic care that goes beyond glucose readings</title>
+      <link>https://www.biifund.com/portfolio-details.php?alias=Sugar.fit</link>
+      <guid isPermaLink="true">https://www.biifund.com/portfolio-details.php?alias=Sugar.fit</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Bertelsmann India Investments led Sugar.fit's $17 million Series B; YourStory reports that Tanglin Venture Partners and B Capital also participated. The Bengaluru company combines continuous glucose monitoring with doctor-led diabetes and obesity care, nutrition and fitness support. It says the funding will expand its clinical network and physical sites in India as well as its AI and technology. The bet is that the data matters when a care team can act on it over time. BII is the lead investor; its portfolio description is not independent evidence of better outcomes.</description>
+    </item>
+    <item>
+      <title>[Out-Of-Pocket] A signup isn't an attended visit</title>
+      <link>https://www.outofpocket.health/p/healthcare-marketing-trends-2026</link>
+      <guid isPermaLink="true">https://www.outofpocket.health/p/healthcare-marketing-trends-2026</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Nikhil Krishnan asks Ours Privacy's Adam Putterman what healthcare companies get wrong when they borrow the ecommerce marketing stack. Two practical differences: a signup can be far from an attended appointment, and a routine embed or tracking pixel can pass more information to third parties than a team expects. Putterman suggests working backward from actual visits and patient economics. He sells privacy tooling, so treat the vendor guidance as a point of view, not a legal conclusion or an independent product assessment.</description>
+    </item>
+    <item>
+      <title>[The Enduring Founder] What Antidote took on when it became the insurer</title>
+      <link>https://www.enduringfounder.com/p/the-antidote-playbook-from-layoffs-to-1-2b</link>
+      <guid isPermaLink="true">https://www.enduringfounder.com/p/the-antidote-playbook-from-layoffs-to-1-2b</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <description>The Enduring Founder goes back through Antidote Health's move from selling virtual visits to selling insurance with its own virtual care team. Its point is that holding the premium lets the company benefit if earlier care prevents expensive treatment, while putting it on the hook for those costs when it does not. The author contrasts the funding headline with state-level insurance filings; the public analysis is readable, while the follow-on playbook is paywalled. Antidote's Dec. 3 announcement confirms $200 million in equity and credit facilities led by Flint Capital at a $1.2 billion equity valuation, but does not say how the financing splits. That is not a $200 million all-equity round.</description>
+    </item>
     <item>
       <title>[Ellipsis Health] CVS Health Ventures and Salesforce co-lead $70M for AI that follows up between visits</title>
       <link>https://www.businesswire.com/news/home/20261217064709/en/Ellipsis-Health-Raises-%2470-Million-Series-B-to-Build-the-AI-Clinical-Operating-System-for-Continuous-Care</link>
