@@ -4,7 +4,42 @@
     <title>Investor Radar — Conversation Briefing</title>
     <link>https://github.com/mckaythomas/investor-radar</link>
     <description>A two-minute scan of the people, claims and events moving health tech, AI and venture conversations. Each item explains the read, who is talking, what sparked it and why it matters now.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 15:00:44 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:10:46 GMT</lastBuildDate>
+    <item>
+      <title>[Second Opinion] Health Gorilla is out of Epic's case; the fight over record access isn't</title>
+      <link>https://www.secondopinion.media/round-up-2026-12-19/</link>
+      <guid isPermaLink="true">https://www.secondopinion.media/round-up-2026-12-19/</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Ruth Reader and Christina Farr use the Health Gorilla dismissal to revisit a question facing data networks: how do they verify that a requester has a legitimate reason to see a patient record? The Dec. 15 federal court filing voluntarily dismissed claims against Health Gorilla with prejudice. It did not resolve the claims against the other defendants or make findings about the allegations. Health Gorilla says it tightened onboarding and removed some previously approved connections. For builders, one thing to check is how their data partner verifies a connection at onboarding and keeps checking it afterward.</description>
+    </item>
+    <item>
+      <title>[Arnaud Auger / Oura] More research uses the ring; that's different from proving the ring makes people healthier</title>
+      <link>https://resources.ouraring.com/science-year-in-review-report-2026</link>
+      <guid isPermaLink="true">https://resources.ouraring.com/science-year-in-review-report-2026</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Cathay Innovation's Arnaud Auger used Oura's 2026 research roundup to draw a line between using a wearable as a measurement tool and showing that wearing one improves health. Oura's own report says more than 200 peer-reviewed publications include the ring and describes work with academic partners, in-app studies and device validation. Those are different kinds of evidence, not a pooled result or an intervention trial. The part of Auger's post worth keeping: what a member does after a bad night matters more than whether the number looks good.</description>
+    </item>
+    <item>
+      <title>[Ran Shaul / K Health] Who sets the rules when the chatbot is inside the health system?</title>
+      <link>https://lnkd.in/p/gZrk468X</link>
+      <guid isPermaLink="true">https://lnkd.in/p/gZrk468X</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description>K Health co-founder Ran Shaul uses Hartford HealthCare's PatientGPT to make a case for co-building rather than buying a generic assistant. He says each deployment has a plain-language policy document specifying what the tool can say, when it escalates and where it routes. Hartford and K Health announced a limited portal beta in March that uses an individual's record and can connect them to care; this post is about how it is governed, not a new launch or an independent safety evaluation. The buyer question is who can change those policies and who takes responsibility when the tool escalates.</description>
+    </item>
+    <item>
+      <title>[Lovell Minnick] Plutus Health adds capital to combine specialty billing and practice software</title>
+      <link>https://www.businesswire.com/news/home/20261217743012/en/Plutus-Health-Announces-Strategic-Investment-from-Lovell-Minnick-to-Accelerate-Growth</link>
+      <guid isPermaLink="true">https://www.businesswire.com/news/home/20261217743012/en/Plutus-Health-Announces-Strategic-Investment-from-Lovell-Minnick-to-Accelerate-Growth</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Lovell Minnick announced a strategic investment in Plutus Health, a revenue cycle company serving specialized providers such as autism therapy practices and ambulatory surgery centers. The firm is also investing in Artemis ABA, which makes clinical, practice and billing software for autism therapy and shares a founder with Plutus. Terms were not disclosed and CEO Thomas John remains a significant shareholder. This is a different angle from standalone billing automation: the investor is backing a specialty workflow spanning the visit, documentation and payment. Performance claims in the announcement come from the parties to the deal.</description>
+    </item>
+    <item>
+      <title>[Doctronic / Utah] Renewal extends the sandbox without automatically expanding autonomy</title>
+      <link>https://www.businesswire.com/news/home/20261216057198/en/Doctronic-and-Utahs-Office-of-Artificial-Intelligence-Policy-Renew-Regulatory-Sandbox</link>
+      <guid isPermaLink="true">https://www.businesswire.com/news/home/20261216057198/en/Doctronic-and-Utahs-Office-of-Artificial-Intelligence-Policy-Renew-Regulatory-Sandbox</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Doctronic and Utah's Office of Artificial Intelligence Policy announced a second 12-month term for the prescription-renewal pilot. Utah's public pilot page still describes Phase 1, where a licensed practitioner must authorize each request; its FAQ says Phase 2 eligibility is now assessed by medication group and still requires the office's approval. The agreement concerns renewal of existing prescriptions within the pilot, not new prescribing authority. Extending a state pilot is different from moving it to the next phase, and the announcement does not establish federal authorization.</description>
+    </item>
     <item>
       <title>[Reach Capital] Six layers under the clinical AI demo</title>
       <link>https://www.reachcapital.com/resources/thought-leadership/clinical-ai-healthcare/</link>
