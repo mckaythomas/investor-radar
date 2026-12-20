@@ -4,7 +4,42 @@
     <title>Investor Radar — Conversation Briefing</title>
     <link>https://github.com/mckaythomas/investor-radar</link>
     <description>A two-minute scan of the people, claims and events moving health tech, AI and venture conversations. Each item explains the read, who is talking, what sparked it and why it matters now.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 15:10:46 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 15:17:39 GMT</lastBuildDate>
+    <item>
+      <title>[West Health / Gallup] People use chatbots, but the regular doctor's office is still a much more common source of advice</title>
+      <link>https://news.gallup.com/poll/1000178/doctors-far-outrank-ai-social-media-for-medical-advice</link>
+      <guid isPermaLink="true">https://news.gallup.com/poll/1000178/doctors-far-outrank-ai-social-media-for-medical-advice</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>AMA CEO John Whyte and HealthTap founder Geoffrey Rutledge both brought this survey to LinkedIn. In a November survey of 2,020 U.S. adults, 88% said they use their regular doctor or practice for medical information or advice and 31% said they use AI chatbots. Respondents could report using multiple sources; this was not a forced choice about trust or a measure of where any one patient goes first. Whyte's distinction between information and clinical judgment is the product question: what happens after a patient gets an answer and wants care?</description>
+    </item>
+    <item>
+      <title>[Dennis Hong / ShawSpring] AI inside Epic's workflow is not the same as AI replacing the EHR</title>
+      <link>https://lnkd.in/p/gzM3KaUZ</link>
+      <guid isPermaLink="true">https://lnkd.in/p/gzM3KaUZ</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <description>ShawSpring founder Dennis Hong argues that AI has so far strengthened the incumbent EHR because many useful new tools have to run inside the workflow Epic already owns. In his view, the more credible challenges are rules that make data easier to move and consumer AI that becomes the patient's first stop. Those are different threats: one weakens the hold on the record, while the other changes who gets the patient's question first. This is an investor's interpretation, not proof that Epic has gained share because of AI.</description>
+    </item>
+    <item>
+      <title>[Colin DuRant / Elion] Cheaper appeals don't necessarily mean cheaper administration</title>
+      <link>https://lnkd.in/p/gzQZsTXY</link>
+      <guid isPermaLink="true">https://lnkd.in/p/gzQZsTXY</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Elion's Colin DuRant points out that cutting the labor needed to contest a denied claim changes which claims are worth contesting. A provider could collect more and still create more work for the payer; a payer could do the reverse with cheaper audits. The useful distinction is savings for one organization versus savings for the whole system. DuRant leaves the main question open: do lower costs produce more disputes, or make it less worthwhile to deny a claim that someone will now challenge?</description>
+    </item>
+    <item>
+      <title>[Elucid] GE HealthCare and IAG add to a Series D now totaling $80M</title>
+      <link>https://www.businesswire.com/news/home/20261215506526/en/Elucid-Upsizes-Series-D-Financing-to-$80-Million</link>
+      <guid isPermaLink="true">https://www.businesswire.com/news/home/20261215506526/en/Elucid-Upsizes-Series-D-Financing-to-$80-Million</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Elucid says additional investment from GE HealthCare and IAG Capital Partners raised the total of its previously announced $55 million Series D to $80 million. The company makes AI software for cardiac CT imaging and says the capital will help expand commercialization and deepen work with imaging manufacturers. The strategic question is whether moving closer to equipment makers helps the software reach routine clinical workflows. The $80 million is the expanded round total, not a fresh $80 million on top of the earlier amount.</description>
+    </item>
+    <item>
+      <title>[AI Design Ventures] A new operator-led studio tests a single home for wearables, labs and health history</title>
+      <link>https://aidvc.ai/</link>
+      <guid isPermaLink="true">https://aidvc.ai/</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <description>CardioDiagnostics founder Ziad Sankari announced AI Design Ventures, which describes itself as a studio and investment company primarily backing ventures it builds and operates itself. One is LivenOS, whose public site describes a private beta that combines wearables, labs, genetics and habits. The studio says it may selectively invest externally, but did not announce a fund size or specific external deal in the sources reviewed. The part to watch is whether bringing the data together gives someone a clearer next step, rather than more scores to interpret.</description>
+    </item>
     <item>
       <title>[Second Opinion] Health Gorilla is out of Epic's case; the fight over record access isn't</title>
       <link>https://www.secondopinion.media/round-up-2026-12-19/</link>
