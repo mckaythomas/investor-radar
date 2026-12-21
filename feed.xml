@@ -4,7 +4,42 @@
     <title>Investor Radar — Conversation Briefing</title>
     <link>https://github.com/mckaythomas/investor-radar</link>
     <description>A two-minute scan of the people, claims and events moving health tech, AI and venture conversations. Each item explains the read, who is talking, what sparked it and why it matters now.</description>
-    <lastBuildDate>Sun, 20 Dec 2026 15:17:39 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:35:02 GMT</lastBuildDate>
+    <item>
+      <title>[Health Enterprise Partners] Quantivly raises $7.5M to make more use of the scanners hospitals already have</title>
+      <link>https://www.prnewswire.com/news-releases/quantivly-raises-7-5-million-series-a-to-increase-access-to-medical-imaging-302972744.html</link>
+      <guid isPermaLink="true">https://www.prnewswire.com/news-releases/quantivly-raises-7-5-million-series-a-to-increase-access-to-medical-imaging-302972744.html</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Health Enterprise Partners led Quantivly's Series A, and managing partner Ezra Mehlman joined the board. The company links imaging-system and scanner data to find gaps in scheduling, then helps staff coordinate exams and follow-up work inside existing workflows. It is a concrete version of the conversation about unused specialist capacity: can the department serve more patients without buying another machine? Quantivly cites a single-center scheduling study; the company announcement does not establish that the result generalizes.</description>
+    </item>
+    <item>
+      <title>[Nikhil Krishnan / Elevance] An employer-funded wallet replaces familiar cost-sharing, but who guides the choice?</title>
+      <link>https://www.elevancehealth.com/newsroom/elevance-health-unveils-new-health-plan-without-traditional-deductibles-or-copays</link>
+      <guid isPermaLink="true">https://www.elevancehealth.com/newsroom/elevance-health-unveils-new-health-plan-without-traditional-deductibles-or-copays</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Out-Of-Pocket's Nikhil Krishnan asks whether giving patients a wallet and price information actually steers them to lower-cost providers, or leaves them to choose. Elevance's Clear Choice Flex announcement says employer funds are available from the first day of coverage and can pay for eligible medical and pharmacy expenses, with payments counting toward the out-of-pocket maximum. It plans an initial rollout to select New York employers in the second half of 2027. No traditional deductible or copay does not mean all care is free, and no savings are established by the announcement.</description>
+    </item>
+    <item>
+      <title>[Anurag Sahoo] What does the physician do before the approve button?</title>
+      <link>https://www.linkedin.com/pulse/stop-treating-physicians-like-spellcheckers-clinical-ai-anurag-sahoo-0x0lc/</link>
+      <guid isPermaLink="true">https://www.linkedin.com/pulse/stop-treating-physicians-like-spellcheckers-clinical-ai-anurag-sahoo-0x0lc/</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Neurointerventionalist Anurag Sahoo argues that putting a physician at the end of an AI workflow to approve or reject outputs is not enough to justify calling it clinical oversight. He asks builders to define how clinicians shape and evaluate a system before deployment, then define what reviewers can see and do when a case reaches them. This is an opinion piece, not a clinical comparison or a new oversight standard. The question it leaves for buyers: can the clinician really change the course of care, or only sign off on it?</description>
+    </item>
+    <item>
+      <title>[Prenuvo / POLARIS] Finding cancers on scans isn't the same as proving a screening benefit</title>
+      <link>https://pmc.ncbi.nlm.nih.gov/articles/PMC13885861/</link>
+      <guid isPermaLink="true">https://pmc.ncbi.nlm.nih.gov/articles/PMC13885861/</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Prenuvo resurfaced its November POLARIS paper on LinkedIn. The retrospective single-site analysis included 1,011 people without known active cancer who had follow-up data. Twenty-two reported cancer diagnoses after workup of scan findings; only about 40% of those originally scanned completed the follow-up calls, and outcomes were patient-reported rather than independently checked against pathology reports. The finding is about observed detection in this cohort, not whether screening helps people live longer or should replace existing screening.</description>
+    </item>
+    <item>
+      <title>[upGrad / Lymph Labs] An education company bets on tools doctors use between patients</title>
+      <link>https://inc42.com/buzz/lymph-labs-raises-%E2%82%B938-cr-from-upgrad-to-build-ai-platform-for-doctors/</link>
+      <guid isPermaLink="true">https://inc42.com/buzz/lymph-labs-raises-%E2%82%B938-cr-from-upgrad-to-build-ai-platform-for-doctors/</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Inc42 and Business Standard report that upGrad invested 38 crore rupees in Lymph Labs, an Indian startup building a source-linked medical evidence tool for doctors. The pitch combines searchable studies and clinical trials with Indian guidelines clinicians can check directly. For upGrad, it is a move from selling learning programs toward serving professionals while they work. The planned public launch is early 2027; early usage numbers come from the company and say nothing about clinical accuracy.</description>
+    </item>
     <item>
       <title>[West Health / Gallup] People use chatbots, but the regular doctor's office is still a much more common source of advice</title>
       <link>https://news.gallup.com/poll/1000178/doctors-far-outrank-ai-social-media-for-medical-advice</link>
