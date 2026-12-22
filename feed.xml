@@ -4,7 +4,42 @@
     <title>Investor Radar — Conversation Briefing</title>
     <link>https://github.com/mckaythomas/investor-radar</link>
     <description>A two-minute scan of the people, claims and events moving health tech, AI and venture conversations. Each item explains the read, who is talking, what sparked it and why it matters now.</description>
-    <lastBuildDate>Mon, 21 Dec 2026 14:35:02 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:13:34 GMT</lastBuildDate>
+    <item>
+      <title>[Matthew Holt / Google Cloud] Gemini's healthcare pitch is to work across systems, not replace the record</title>
+      <link>https://thehealthcareblog.com/blog/2026/12/22/aashima-gupta-google-cloud/</link>
+      <guid isPermaLink="true">https://thehealthcareblog.com/blog/2026/12/22/aashima-gupta-google-cloud/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Matthew Holt asks Google Cloud's Aashima Gupta what Gemini for healthcare does that a standalone chatbot can't. Her answer is that the work crosses records, benefits, clinical guidelines and operating systems, so the same tool needs to gather the right context and help teams act without bypassing source permissions. Google's original November announcement calls it a U.S. preview. The useful distinction is between connecting systems and proving reliable execution across them. Those are different milestones, and this is the vendor's description, not an adoption or outcomes study.</description>
+    </item>
+    <item>
+      <title>[Jen Horonjeff / Real Patients] A research bid can reward the teams that skip verification</title>
+      <link>https://lnkd.in/p/gQUWwNja</link>
+      <guid isPermaLink="true">https://lnkd.in/p/gQUWwNja</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Real Patients founder Jen Horonjeff summarizes the conversation that followed her post on fake survey participants. The revealing point came from the bidding side: when a proposal is scored on cost and turnaround but not on how participants are verified, the team budgeting time for verification can look worse than one that skips it. A commenter says their team shut down a survey because of bot activity. These are practitioner accounts, not an estimate of how common the problem is. The procurement question is whether a bid explains how the responses will be checked before anyone relies on them.</description>
+    </item>
+    <item>
+      <title>[LRVHealth / Current Health] A $17M round for the care layer around advanced treatment</title>
+      <link>https://currenthealth.com/insights/news/current-health-raises-17-million-growth-round/</link>
+      <guid isPermaLink="true">https://currenthealth.com/insights/news/current-health-raises-17-million-growth-round/</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>LRVHealth led Current Health's $17 million growth round, with FCA Venture Partners and MMC Ventures participating. Founder Christopher McGhee bought the business back from Best Buy in 2025. The current focus is remote monitoring plus a nursing team that can coordinate with the treating clinician, rather than simply sending device readings. The company says it will put capital into referral coordination and follow-up as well as the monitoring platform. This is coverage of the financing and care model, not evidence that patients can safely change where they receive treatment.</description>
+    </item>
+    <item>
+      <title>[Viola Growth / Opmed] The operating-room schedule is a starting point, not the whole product</title>
+      <link>https://www.opmed.ai/resources/opmed-secures-30m-to-bring-ai-powered-execution-to-healthcare-operations</link>
+      <guid isPermaLink="true">https://www.opmed.ai/resources/opmed-secures-30m-to-bring-ai-powered-execution-to-healthcare-operations</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Viola Growth led Opmed's $30 million Series B. The company started with surgical scheduling and now aims to coordinate staffing and capacity across other departments, including imaging and rehab. Its example is a clinician becoming unavailable: the software proposes a schedule that accounts for qualifications and equipment, and staff can approve changes before they are carried out. That puts this in the same conversation as Quantivly's scanner-capacity work, but at a wider hospital operations level. Performance figures in the announcement come from Opmed, not an independent evaluation.</description>
+    </item>
+    <item>
+      <title>[OASYS NOW] A Dutch seed round for making hospital records usable where they already live</title>
+      <link>https://tech.eu/2026/12/22/oasys-now-raises-eur3m-to-unlock-hospital-data-without-compromising-patient-privacy/</link>
+      <guid isPermaLink="true">https://tech.eu/2026/12/22/oasys-now-raises-eur3m-to-unlock-hospital-data-without-compromising-patient-privacy/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Tech.eu reports that Royalis Investments and InnovationQuarter Capital led a €3 million seed round, with existing investor General Catalyst participating. OASYS NOW says its software works with records already held by hospitals, including scans and PDFs, and processes them within the hospital so directly identifying information can remain there. Trial matching and registry work are examples of the demand. The design claim is about where records are processed; it is not proof that the data cannot be reidentified or that the system meets every applicable rule.</description>
+    </item>
     <item>
       <title>[Health Enterprise Partners] Quantivly raises $7.5M to make more use of the scanners hospitals already have</title>
       <link>https://www.prnewswire.com/news-releases/quantivly-raises-7-5-million-series-a-to-increase-access-to-medical-imaging-302972744.html</link>
