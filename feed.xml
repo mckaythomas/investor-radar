@@ -4,7 +4,63 @@
     <title>Investor Radar — Conversation Briefing</title>
     <link>https://github.com/mckaythomas/investor-radar</link>
     <description>A two-minute scan of the people, claims and events moving health tech, AI and venture conversations. Each item explains the read, who is talking, what sparked it and why it matters now.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 15:13:34 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:17:08 GMT</lastBuildDate>
+    <item>
+      <title>[Joanne Chen / Foundation Capital] The edge cases are the product</title>
+      <link>https://lnkd.in/p/gp3j_3vn</link>
+      <guid isPermaLink="true">https://lnkd.in/p/gp3j_3vn</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Foundation Capital's Joanne Chen argues that as Anthropic moves further into applications, startups in healthcare and insurance can still win by handling the exceptions that buyers cannot afford to miss. She uses a missed medication in a referral and an omitted insurance exclusion to make the stakes concrete. Foundation led Tennr's seed round, so this is an investor's thesis about a portfolio company, not a measured comparison of error rates. The question for founders: do the exceptions you handle this week make the system better at handling the next one?</description>
+    </item>
+    <item>
+      <title>[Jon Lensing / OpenLoop] A telehealth operator bets on continuity over access</title>
+      <link>https://lnkd.in/p/gbBTwWEr</link>
+      <guid isPermaLink="true">https://lnkd.in/p/gbBTwWEr</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <description>OpenLoop CEO Jon Lensing's six predictions for 2027 put economics ahead of the AI headline cycle. The closest pair: he expects more acquisitions because national clinician networks and compliance capacity are costly to build, and thinks continuing relationships and outcomes will matter more once basic access is easy to buy. He also expects wearables, wellness and medicine to overlap. This is an infrastructure vendor's forecast, not deal data. Watch whether buyers ask for evidence that patients come back and do better, or still mostly pay for capacity.</description>
+    </item>
+    <item>
+      <title>[Anna Zych / Oura] What a ring can say once it knows about a prescription</title>
+      <link>https://lnkd.in/p/guUprW5c</link>
+      <guid isPermaLink="true">https://lnkd.in/p/guUprW5c</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Open Wearables writer Anna D. Zych explains what changes when the app sees both wearable readings and medical history: a low resting heart rate looks different once the app knows about a beta blocker. Oura's December 18 launch says U.S. members with a Gen3 or newer can choose providers to connect, and Advisor can consider diagnoses, medications and labs alongside ring readings. Zych connects the launch to Oura's Counsel Health deal. The records feature and the acquisition point in the same direction, but they do not mean the ring can diagnose a condition or that a clinician reviews Advisor's responses.</description>
+    </item>
+    <item>
+      <title>[Matthew Holt / Spring Health] One employer benefit, more than a therapy visit</title>
+      <link>https://thehealthcareblog.com/blog/2026/12/23/jen-foley-spring-health/</link>
+      <guid isPermaLink="true">https://thehealthcareblog.com/blog/2026/12/23/jen-foley-spring-health/</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <description>At HLTH, Matthew Holt asked Spring Health's Jen Foley why an employer mental-health platform needs a marketplace. Foley described putting Sleepio, Daylight and Mightier under the same benefit for people who may need help with sleep, worry or a child's emotional regulation rather than a therapy appointment. Spring's launch describes access as a trade of some employer-sponsored sessions, not an unlimited add-on. Holt also asks whether bots replace therapy; Foley argues for clinician-led care with AI doing support work. This is a vendor interview. The buyer question is who gets matched to the right option and how outcomes compare with the existing benefit.</description>
+    </item>
+    <item>
+      <title>[StartUp Health] Biotech got the big checks; operations got the deals</title>
+      <link>https://media.startuphealth.com/p/follow-the-proof-2026-global-health-innovation-funding-report</link>
+      <guid isPermaLink="true">https://media.startuphealth.com/p/follow-the-proof-2026-global-health-innovation-funding-report</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Nicole Kinsey's year-end count for StartUp Health tracks $38.9B across 998 health innovation deals. In its dataset, AI drug discovery and biotech drew $12.8B, with more than half of that in two Isomorphic Labs rounds. Admin and operations automation was the busiest category at 178 deals and a $10M median round. The distinction matters: total dollars tell you where outsized checks landed; deal counts tell you where more teams found backers. This is StartUp Health's own tracking, and part of the report promotes its portfolio community, so don't treat it as a census or compare it directly to a narrower digital health tally.</description>
+    </item>
+    <item>
+      <title>[Thrive Health Tech] A $31.5M equity filing for the connection care apps assume</title>
+      <link>https://www.sec.gov/Archives/edgar/data/2082802/000208280226000001/0002082802-26-000001.txt</link>
+      <guid isPermaLink="true">https://www.sec.gov/Archives/edgar/data/2082802/000208280226000001/0002082802-26-000001.txt</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Thrive Health Tech's December 22 Form D reports $31,468,073 in equity sold to 15 investors, with the first sale December 21. The filing doesn't name a lead or a round stage. Its prior pre-seed backer Frist Cressey Ventures described Thrive Mobile as a wireless service aimed at people for whom cost or unreliable connectivity makes it harder to use digital care and benefits. The filing confirms financing, not adoption or what the cash is earmarked for. The useful question is whether payers and care providers will fund the connection they need for their own programs to work.</description>
+    </item>
+    <item>
+      <title>[Modi Ventures / Case45] Can one pathology model transfer across cancer types?</title>
+      <link>https://www.globenewswire.com/news-release/2026/12/17/3423452/0/en/case45-emerges-from-stealth-with-more-than-8-million-to-pioneer-zero-shot-ai-in-precision-oncology.html</link>
+      <guid isPermaLink="true">https://www.globenewswire.com/news-release/2026/12/17/3423452/0/en/case45-emerges-from-stealth-with-more-than-8-million-to-pioneer-zero-shot-ai-in-precision-oncology.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Case45 announced more than $8M in total funding, including a $7.4M seed led by Modi Ventures with Verve Ventures and MBX Capital; the total also includes non-dilutive awards. Founder Khalid AbdulJabbar says Case45 uses routine tumor tissue to study how cancers may progress and respond, and aims to use one model across several cancers without retraining it for each. Modi founder Sahir Ali makes the case for getting more value from tissue already collected. That's the company and its investor's account, not proof of benefit in routine care. Watch whether the research translates into decisions clinicians can trust in new settings.</description>
+    </item>
+    <item>
+      <title>[Redesign Health / Arul] Care navigation without another app to install</title>
+      <link>https://www.redesignhealth.com/insights/why-we-invested-in-arul-health</link>
+      <guid isPermaLink="true">https://www.redesignhealth.com/insights/why-we-invested-in-arul-health</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Redesign Health seed investor Kienan O'Brien explains its bet on Arul Health, which announced just over $2.1M in pre-seed financing and was covered by MedCity News on December 22. Founder Eshan Vishwakarma started with cancer navigation; Arul says patients can now text or call for help with bills, financial aid, appointments and rides, with trained navigators backing up the AI. Patients can use it free, without an employer benefit or a new app. This is the lead investor's thesis, not utilization or outcomes data. The next question is who pays once the service can demonstrate that it got someone to care, not merely that it returned a useful answer.</description>
+    </item>
     <item>
       <title>[Matthew Holt / Google Cloud] Gemini's healthcare pitch is to work across systems, not replace the record</title>
       <link>https://thehealthcareblog.com/blog/2026/12/22/aashima-gupta-google-cloud/</link>
