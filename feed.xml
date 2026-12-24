@@ -4,7 +4,49 @@
     <title>Investor Radar — Conversation Briefing</title>
     <link>https://github.com/mckaythomas/investor-radar</link>
     <description>A two-minute scan of the people, claims and events moving health tech, AI and venture conversations. Each item explains the read, who is talking, what sparked it and why it matters now.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 15:17:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:33:32 GMT</lastBuildDate>
+    <item>
+      <title>[The Health Care Blog] The price on the GLP-1 banner is not what month three costs</title>
+      <link>https://thehealthcareblog.com/blog/2026/12/24/a-glp-1-sale-price-isnt-a-price-cut/</link>
+      <guid isPermaLink="true">https://thehealthcareblog.com/blog/2026/12/24/a-glp-1-sale-price-isnt-a-price-cut/</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Calin Rasniceru tracked listed cash prices for U.S. telehealth GLP-1 sellers and logged 162 price changes at 18 sellers from July 30 through December 21, including 62 cuts labeled limited-time sales. His point: a monthly price can reset when the promotion ends or the dose changes, even if the patient has committed to a longer plan. He wants sellers to show the end date, regular price and dose-specific pricing next to the offer. The tracker earns commissions from some sellers. These are listed prices, not what patients actually paid or a recommendation to use a seller.</description>
+    </item>
+    <item>
+      <title>[Neil Patel / Redesign Health] Restoring the chart does not restore the handoff</title>
+      <link>https://lnkd.in/p/gvjXP3ee</link>
+      <guid isPermaLink="true">https://lnkd.in/p/gvjXP3ee</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Redesign Health's Neil Patel points to a Dec. 23 report from the AdvancedMD recovery: clinicians could enter orders but still could not transmit new ones electronically. He uses the gap to argue that AI safety proposals should not make vetted defenders wait for tools that could help them protect care workflows. Patel explicitly doesn't know if AI played a role in the incident. The Sanders bill he discusses, S.5493, was introduced and referred to committee, not enacted. For practices, the practical distinction is between getting a screen back and getting an order all the way to the lab.</description>
+    </item>
+    <item>
+      <title>[Arpan Parikh / Kin Health] A visit note for the other person in the room</title>
+      <link>https://lnkd.in/p/g45Kbac2</link>
+      <guid isPermaLink="true">https://lnkd.in/p/g45Kbac2</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Kin co-founder Arpan Parikh looks back at three choices from its May launch: build for patients, start without payer or health-system integrations, and design for someone who does not already use AI tools. Maveron led the $9M seed in May; this is a founder's retrospective, not new funding. Clinical scribes and patient summaries may start with the same conversation, but they have different jobs. Kin is betting on a simple test: after the visit, can the patient remember what was said and know what to do next?</description>
+    </item>
+    <item>
+      <title>[Vadim Gordin] Who gets paid to look at a photo between visits?</title>
+      <link>https://lnkd.in/p/g8ubcZeM</link>
+      <guid isPermaLink="true">https://lnkd.in/p/g8ubcZeM</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Vadim Gordin turns a question from Blaine Warkentine about between-visit care into a concrete example: a direct primary care pediatrician gives families an ear camera that can send them back to the clinician, rather than always to an appointment. The point is the membership payment and the person who reviews the image, not the gadget. A commenter pushes back that an insurance-billing practice can sometimes review a photo too; the workflow still has to get it to the right clinician after hours. It's an illustrative scenario, not a claim that the model improves outcomes.</description>
+    </item>
+    <item>
+      <title>[Headline / Bean] A pediatric obesity clinic designed around the family</title>
+      <link>https://www.linkedin.com/feed/update/urn:li:activity:7539358726676447233</link>
+      <guid isPermaLink="true">https://www.linkedin.com/feed/update/urn:li:activity:7539358726676447233</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Headline's Matt Brown explains the $15M Bean seed: the virtual provider brings a child, caregivers, a physician and a dietitian into the same care plan, with weekly dietitian coaching and updates to referring pediatricians. Bean's own announcement names Headline and SpringTide Ventures as co-leads and Mother Ventures as a participant. The pitch matters because specialty care for children depends on what a family can keep doing between visits. Brown is an investor and early signups came from the company, not an independent study of patient outcomes.</description>
+    </item>
+    <item>
+      <title>[Specialist VC / Calm/Storm] Amorphous wants hospitals to query their own notes</title>
+      <link>https://tech.eu/2026/12/15/amorphous-raises-2-3m-to-analyse-hospital-patient-data-using-ai/</link>
+      <guid isPermaLink="true">https://tech.eu/2026/12/15/amorphous-raises-2-3m-to-analyse-hospital-patient-data-using-ai/</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Amorphous came out of stealth with a $2.3M pre-seed co-led by Specialist VC and Calm/Storm Ventures, Tech.eu reported. Co-founders Nikita Trojanskis and Dylan Sandfelder want to turn free-text records into structured data and let hospital teams ask questions about the resulting dataset. Investor BADideas.fund says the draw is learning from the hospital's own records, rather than starting a separate data collection effort. The company describes work on Latvian health service data; that is not independent evidence of clinical benefit. The test is whether another hospital can verify the extracted data and reproduce the answer.</description>
+    </item>
     <item>
       <title>[Joanne Chen / Foundation Capital] The edge cases are the product</title>
       <link>https://lnkd.in/p/gp3j_3vn</link>
