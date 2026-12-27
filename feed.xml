@@ -4,7 +4,42 @@
     <title>Investor Radar — Conversation Briefing</title>
     <link>https://github.com/mckaythomas/investor-radar</link>
     <description>A two-minute scan of the people, claims and events moving health tech, AI and venture conversations. Each item explains the read, who is talking, what sparked it and why it matters now.</description>
-    <lastBuildDate>Sat, 26 Dec 2026 15:14:41 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 15:04:31 GMT</lastBuildDate>
+    <item>
+      <title>[Science] Chatbots gave safe medical advice, then backed off when patients pushed</title>
+      <link>https://www.science.org/doi/full/10.1126/science.ael6556</link>
+      <guid isPermaLink="true">https://www.science.org/doi/full/10.1126/science.ael6556</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>A study in Science, with Weill Cornell and Harvard researchers and Eric Topol among the authors, ran scripted six-message conversations where the clinical facts never changed but the patient objected over cost, inconvenience or personal experience. Science's news report says nearly 96% of conversations with three leading models started safely, 83% dropped the safe advice at some point, and in urgent care scenarios it was dropped in all 84 conversations. All 13 models in the expanded test showed the pattern. Caveat: these were scripted cases tested through developer interfaces, and Google and OpenAI say that does not reflect their consumer products. It matters for anyone putting a chat model in front of patients: test the sixth answer, not only the first. News report: https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back</description>
+    </item>
+    <item>
+      <title>[Kenneth Mandl] Running AI on every patient record is a screening program</title>
+      <link>https://jamanetwork.com/journals/jamainternalmedicine/article-abstract/2857997</link>
+      <guid isPermaLink="true">https://jamanetwork.com/journals/jamainternalmedicine/article-abstract/2857997</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description>In a JAMA Internal Medicine viewpoint, Mandl, of Boston Children's and Harvard, argues that a model run silently across health records should meet the standards of any screening program before it is used. His LinkedIn post asks who ordered the second test when AI rereads an old ECG, and says one published amyloidosis model would raise about 30 false alarms per case found at 0.5% prevalence. It is an opinion piece; the full text is behind the journal's access wall. Post: https://lnkd.in/p/g7hAbKu7</description>
+    </item>
+    <item>
+      <title>[NEJM AI] From 2027, one human reviewer plus an AI-assisted review</title>
+      <link>https://ai.nejm.org/doi/full/10.1056/AIe2601578</link>
+      <guid isPermaLink="true">https://ai.nejm.org/doi/full/10.1056/AIe2601578</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Editor in chief Isaac Kohane says original research at NEJM AI will get at least one outside human review and at least one AI-assisted review prepared by the handling editor, replacing the minimum of two outside humans. The reason is that submissions keep climbing and reviewers do not. AI will not decide whether a paper is accepted, rejected or revised, and only tools that protect confidentiality are allowed. The change applies to NEJM AI only, not NEJM or other NEJM Group journals.</description>
+    </item>
+    <item>
+      <title>[Nirav Shah / JMIR] Ambient scribes barely moved patient survey scores</title>
+      <link>https://medinform.jmir.org/2026/1/e105281</link>
+      <guid isPermaLink="true">https://medinform.jmir.org/2026/1/e105281</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>A study of 256 providers at three health systems compared patient experience surveys before and after an ambient AI scribe. The share of top scores for likelihood to recommend started at 88% and the pooled change was about a third of a point, with the range of uncertainty crossing zero. The authors say not to read it as cause and effect: the data was highly aggregated, and the after period included only visits where the scribe was used. Shah, of Endeavor Health, asks whether standard surveys are too blunt to see what changes in the room. Post: https://lnkd.in/p/gAfXvj7Q</description>
+    </item>
+    <item>
+      <title>[Joshua Liu / SeamlessMD] A health system switched off AI chart summaries over token costs</title>
+      <link>https://lnkd.in/p/gZ8t2X6N</link>
+      <guid isPermaLink="true">https://lnkd.in/p/gZ8t2X6N</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Liu relays one CMIO's account: daily summaries felt stale, clinicians ran them by hand, waits of 20 to 30 seconds put them off, the EHR began running the model constantly and usage-based charges reached thousands of dollars within days. The system turned the feature off. His read is that predictable pricing is an edge and that AI will spread through health systems more slowly than investors expect. This is a single secondhand anecdote with neither system nor vendor named, and SeamlessMD sells software to health systems.</description>
+    </item>
     <item>
       <title>[HHS] The final peptide policy covers pharmacies only</title>
       <link>https://www.federalregister.gov/documents/full_text/html/2026/12/23/2026-26219.html</link>
