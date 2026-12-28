@@ -4,7 +4,42 @@
     <title>Investor Radar — Conversation Briefing</title>
     <link>https://github.com/mckaythomas/investor-radar</link>
     <description>A two-minute scan of the people, claims and events moving health tech, AI and venture conversations. Each item explains the read, who is talking, what sparked it and why it matters now.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 15:04:31 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:42:12 GMT</lastBuildDate>
+    <item>
+      <title>[Eric Topol] Galleri is approved. The trial behind it missed its main goal</title>
+      <link>https://erictopol.substack.com/p/how-to-make-galleri-and-whole-body</link>
+      <guid isPermaLink="true">https://erictopol.substack.com/p/how-to-make-galleri-and-whole-body</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <description>FDA approved GRAIL's Galleri multi-cancer blood test on December 15 for adults 50 and older (https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older). Topol argues the excitement is ahead of the evidence: in the 142,250-person NHS trial, three annual tests did not cut stage 3 and 4 cancers on the main measure, and about two of three cancers were missed. He also credits a very low false positive rate, fewer stage 4 cancers on a secondary measure and detection of cancers with no screening test. No mortality benefit has been shown. He is similarly cautious about whole-body MRI, where over 90% of scans find something, mostly harmless.</description>
+    </item>
+    <item>
+      <title>[Owen McCarthy] Noctrix got to a ResMed exit without broad insurance coverage</title>
+      <link>https://lnkd.in/p/gUUnS54h</link>
+      <guid isPermaLink="true">https://lnkd.in/p/gUUnS54h</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <description>McCarthy, of McCarthy Life Sciences, uses Noctrix Health, maker of a prescription wearable for restless legs, to argue that a device company can reach a strong exit before Medicare or every large payer covers it. It had clinical data, FDA authorization, its own billing codes and revenue, and ResMed already knew it as an investor. Timing note: the post reads as fresh news, but ResMed announced completion on June 1, 2026 at $340 million (https://investor.resmed.com/news-events/press-releases/detail/424/resmed-completes-acquisition-of-noctrix-health-expanding-clinical-sleep-health-portfolio). The lesson is his reading of one deal, not a rule.</description>
+    </item>
+    <item>
+      <title>[Marathon Health] Employers say they will spend on primary care before shifting more cost to workers</title>
+      <link>https://marathon.health/resources/news/employer-health-benefits-costs-survey</link>
+      <guid isPermaLink="true">https://marathon.health/resources/news/employer-health-benefits-costs-survey</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>In a survey of 300 benefits leaders at employers with 1,000 or more staff, 54% expect to put more into primary care and prevention, 40% to consolidate vendors and 26% to shift costs to employees; 77% say they are held accountable for costs. The survey was run in September and commissioned by Marathon, which sells employer primary care, so weigh it that way. Cost forecasts differ by source: Marathon cites Marsh at 8.2% per employee for 2027, while Aon projects 9.5%. It is circulating again as budget talk heats up; David DeRoma and Andrew McConnell note that a one-year budget makes slow-paying prevention hard to defend.</description>
+    </item>
+    <item>
+      <title>[Nikhil Krishnan] Make it easier for drugs to go over the counter</title>
+      <link>https://lnkd.in/p/gwexGQBv</link>
+      <guid isPermaLink="true">https://lnkd.in/p/gwexGQBv</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Krishnan, who writes Out-Of-Pocket, says far more medicines should be available without a prescription and the path to get there should be easier. His point for health tech: part of the pull of AI doctors is that they work as a back door to over-the-counter access for some prescription drugs, though not necessarily with the price pressure real retail competition would bring. An opinion, with no data offered.</description>
+    </item>
+    <item>
+      <title>[Joshua Liu / SeamlessMD] Fourteen years of health tech lessons, part one</title>
+      <link>https://lnkd.in/p/gN6wJG-X</link>
+      <guid isPermaLink="true">https://lnkd.in/p/gN6wJG-X</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Liu recounts SeamlessMD from 2012 to 2018: Y Combinator passed, expecting record systems to replace it; 91% of seed investors he met said no; Canada gave evidence but little revenue, and US health systems had better reasons to pay. His most useful point for founders: he got integrations with Epic, Oracle and MEDITECH by winning their large customers first and having those customers push. The product also cut length of stay when the goal had been readmissions. Outcome claims are the company's own.</description>
+    </item>
     <item>
       <title>[Science] Chatbots gave safe medical advice, then backed off when patients pushed</title>
       <link>https://www.science.org/doi/full/10.1126/science.ael6556</link>
