@@ -4,7 +4,42 @@
     <title>Investor Radar — Conversation Briefing</title>
     <link>https://github.com/mckaythomas/investor-radar</link>
     <description>A two-minute scan of the people, claims and events moving health tech, AI and venture conversations. Each item explains the read, who is talking, what sparked it and why it matters now.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 14:42:12 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 15:00:35 GMT</lastBuildDate>
+    <item>
+      <title>[Konstantine Buhler / Sequoia] Drugs are the one crack where health moves fast, and Sequoia is watching biotech</title>
+      <link>https://lnkd.in/p/gcGeUJ7Y</link>
+      <guid isPermaLink="true">https://lnkd.in/p/gcGeUJ7Y</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Buhler, a Sequoia partner, says healthcare mostly moves like a glacier, prevention included, but markets find the one open crack and that crack is drugs. He points to GLP-1s and argues AI now removes the scarce-talent limit on drug discovery, setting up five busy years for biotech. In the replies, physician-investor David Berry of Averin Capital disagrees: talent was never the main limit, since about 90% of drugs entering trials still fail, and the change comes when AI predicts human biology before the clinic. The GLP-1 and AI company revenue comparison in the post is his and was not checked here.</description>
+    </item>
+    <item>
+      <title>[THCB / Raheel Sohail] Insurers said clinicians already review every medical denial. Show it</title>
+      <link>https://thehealthcareblog.com/blog/2026/12/29/insurers-owe-physicians-proof-of-their-prior-authorization-pledge/</link>
+      <guid isPermaLink="true">https://thehealthcareblog.com/blog/2026/12/29/insurers-owe-physicians-proof-of-their-prior-authorization-pledge/</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Sohail, a physician who has worked on both plan and provider sides, takes the one line in insurers' June 2025 prior authorization pledge that they said was already in effect: a qualified clinician reviews every clinical denial. He says the proof should be visible in the denial letter. He cites an AMA survey where only 24% of physicians said appropriately qualified clinicians consistently reviewed those denials, and notes that measures what doctors believe, not what case files show. Worth watching for anyone building around prior authorization.</description>
+    </item>
+    <item>
+      <title>[Christian Pean / RevelAi] Physician pay is about nine cents of the health dollar</title>
+      <link>https://lnkd.in/p/gWTYUjJH</link>
+      <guid isPermaLink="true">https://lnkd.in/p/gWTYUjJH</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Pean, a Duke orthopedic surgeon and founder of RevelAi Health, splits the $5.7 trillion the US spent in 2025: about 32 cents of each dollar to hospitals, 21 to physician and clinical services and 9 to retail prescriptions, which matches CMS figures (https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet). His own estimate is that physicians' take-home pay is about 9 cents, so a 10% pay cut would save under 1%. That last step rests on 2017 tax data from a separate study and his math.</description>
+    </item>
+    <item>
+      <title>[Oura] The app data lawsuit is back in the feed as clinical care gets added</title>
+      <link>https://truthinadvertising.org/wp-content/uploads/2026/12/AG-v-Oura-complaint.pdf</link>
+      <guid isPermaLink="true">https://truthinadvertising.org/wp-content/uploads/2026/12/AG-v-Oura-complaint.pdf</guid>
+      <pubDate>Tue, 03 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Four users filed a proposed class action on November 3 (A.G. v. Oura, No. 3:26-cv-13131, Northern District of California) alleging Oura's app sent sensitive health details to vendors including Twilio and Braze without consent. These are allegations; nothing has been decided. It is circulating now after Bomi Joseph, who publishes critiques of Oura, argued the question matters more since Oura completed its Counsel Health deal and connected clinical records. The lesson for health apps: check what your analytics and messaging kits send. His post: https://lnkd.in/p/gmq2YCMZ</description>
+    </item>
+    <item>
+      <title>[Vida Health] A Milliman study of its risk score, and what it does not show</title>
+      <link>https://media.milliman.com/v1/media/edge/images/millimaninc5660-milliman6442-prod27d5-0001/media/Milliman/PDFs/2026-Articles/12-10-26_Vida-Health-Metabolic-Control-Index.pdf</link>
+      <guid isPermaLink="true">https://media.milliman.com/v1/media/edge/images/millimaninc5660-milliman6442-prod27d5-0001/media/Milliman/PDFs/2026-Articles/12-10-26_Vida-Health-Metabolic-Control-Index.pdf</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Vida CEO Joe M. says an independent Milliman review found Vida's Metabolic Control Index predicted the next year's cost. The report does not say that. It compared a claims-based stand-in for the score with cost in the same year across about 12 million adults and found a positive relationship. It states that testing the score as a prediction tool was out of scope, and that it did not validate the scoring method or clinical outcomes. Vida commissioned the work. A useful reminder to read the report before repeating a vendor's summary. His post: https://lnkd.in/p/gAAPAHWs</description>
+    </item>
     <item>
       <title>[Eric Topol] Galleri is approved. The trial behind it missed its main goal</title>
       <link>https://erictopol.substack.com/p/how-to-make-galleri-and-whole-body</link>
