@@ -4,7 +4,42 @@
     <title>Investor Radar — Conversation Briefing</title>
     <link>https://github.com/mckaythomas/investor-radar</link>
     <description>A two-minute scan of the people, claims and events moving health tech, AI and venture conversations. Each item explains the read, who is talking, what sparked it and why it matters now.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 15:00:35 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:39:44 GMT</lastBuildDate>
+    <item>
+      <title>[Marta Zanchi / NINA] A healthtech VC grades her own 2026 predictions</title>
+      <link>https://medium.com/ninacapital/the-deployment-era-predictions-for-2026-d3d32f0b2151</link>
+      <guid isPermaLink="true">https://medium.com/ninacapital/the-deployment-era-predictions-for-2026-d3d32f0b2151</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Zanchi, founding managing partner of NINA, a venture firm that invests only in health tech, checked last December's list in a LinkedIn post this week. Her verdict: direction mostly right, timing and some players wrong. Point solutions gave way to operations and ambient notes became a record system feature, but the IPO window she expected did not open, Oura pulled its listing, and M&amp;A became nearly the only exit at lower values. She also could not find a health tech company at $10 million in recurring revenue with fewer than five people, and puts that down to selling to cautious health systems one contract at a time. The figures in her review are hers and were not checked here. The link is her original December 2025 list; the review itself is on LinkedIn.</description>
+    </item>
+    <item>
+      <title>[Jeff W. / Atomic Object] Some health system CIOs are done buying single-purpose AI tools</title>
+      <link>https://lnkd.in/p/gEqJh9GU</link>
+      <guid isPermaLink="true">https://lnkd.in/p/gEqJh9GU</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Jeff W. picks up a Becker's piece in which Quorum Health CIO Paul Novak says he would not buy separate AI tools for prior authorization, denials and documentation today, because record and billing vendors are building them in and the models are a commodity (copy of the article: https://ramaonhealthcare.com/what-health-system-cios-wont-buy-in-2027/). He agrees about models but not that the layer on top is thin: knowing payer rules and exceptions is the hard part. His questions for any vendor: which of our rules do you handle, who updates them and how fast, do we get them back if we leave, and what do you do that our record vendor is not building. Atomic builds custom software, and he says to weigh his view that way.</description>
+    </item>
+    <item>
+      <title>[Hadas Bitran] When a patient argues, does the AI hold its ground?</title>
+      <link>https://hadasbitran.substack.com/p/ai-and-the-risk-of-people-pleasing</link>
+      <guid isPermaLink="true">https://hadasbitran.substack.com/p/ai-and-the-risk-of-people-pleasing</guid>
+      <pubDate>Tue, 29 Dec 2026 11:55:23 GMT</pubDate>
+      <description>Bitran, who works on health AI at Microsoft, writes on her personal blog about the Science study on chatbots giving in to patient pushback. Her addition: many health AI benchmarks mostly test single answers or short exchanges, including OpenAI's HealthBench, where by her count only 42% of cases are multi-turn. Even the longer ones supply a fixed history instead of judging the whole conversation. If you ship a patient-facing model, your tests need to argue back. Her employer builds health AI, so she has an interest.</description>
+    </item>
+    <item>
+      <title>[THCB] A state joining a licensure compact does not mean you can practice there yet</title>
+      <link>https://thehealthcareblog.com/blog/2026/12/30/joined-is-not-live-the-licensure-compact-gap-workforce-planners-keep-missing/</link>
+      <guid isPermaLink="true">https://thehealthcareblog.com/blog/2026/12/30/joined-is-not-live-the-licensure-compact-gap-workforce-planners-keep-missing/</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Zhang Qiang warns telehealth and staffing teams against reading compact maps as coverage. As of December 15, by the author's check of commission sites, the Counseling Compact had 40 jurisdictions enacted and only 11 issuing privileges, and the Social Work Compact had 35 enacted and none issuing licenses, with its data system expected in spring 2027. The medical compact speeds up separate state licenses; it does not create one multistate license. Check the commission's live status before you plan coverage.</description>
+    </item>
+    <item>
+      <title>[PointClickCare] A nursing home platform builds what its partners sell</title>
+      <link>https://pointclickcare.com/press-releases/pointclickcare-launches-advisor-suite-expanding-ai-native-workflow-automation-solutions-for-skilled-nursing/</link>
+      <guid isPermaLink="true">https://pointclickcare.com/press-releases/pointclickcare-launches-advisor-suite-expanding-ai-native-workflow-automation-solutions-for-skilled-nursing/</guid>
+      <pubDate>Tue, 02 Jun 2026 12:00:00 GMT</pubDate>
+      <description>Back in the conversation because Thomas Czartoryski of YovaCare argues PointClickCare will squeeze its own integration partners, pointing to its Referral Advisor for admissions, announced in January and folded into an AI suite in June. In the replies, interoperability consultant Brendan Keeler says this is normal platform behavior that partners should expect, though healthcare gives them some legal recourse. Czartoryski is building a rival record system for nursing homes, so he has a stake.</description>
+    </item>
     <item>
       <title>[Konstantine Buhler / Sequoia] Drugs are the one crack where health moves fast, and Sequoia is watching biotech</title>
       <link>https://lnkd.in/p/gcGeUJ7Y</link>
