@@ -4,7 +4,49 @@
     <title>Investor Radar — Conversation Briefing</title>
     <link>https://github.com/mckaythomas/investor-radar</link>
     <description>A two-minute scan of the people, claims and events moving health tech, AI and venture conversations. Each item explains the read, who is talking, what sparked it and why it matters now.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 14:57:01 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:49:54 GMT</lastBuildDate>
+    <item>
+      <title>[Brendan Keeler / Health API Guy] 2026 in one question: if AI can run software, what happens to the record system?</title>
+      <link>https://healthapiguy.substack.com/p/the-2026-health-api-guy-year-in-review</link>
+      <guid isPermaLink="true">https://healthapiguy.substack.com/p/the-2026-health-api-guy-year-in-review</guid>
+      <pubDate>Thu, 31 Dec 2026 20:00:00 GMT</pubDate>
+      <description>Keeler's year in review ties 2026 together: Anthropic and OpenAI launched health products, lawsuits piled up around Epic, federal agencies treated information blocking as a competition problem, agents started logging into MyChart, and in December ONC shelved information blocking changes in HTI-5 while EHRs began opening AI connectors. His read: the system of record is bending, not breaking. This is his own summary of his own work; treat the rule details as his account and check the ONC text before relying on them.</description>
+    </item>
+    <item>
+      <title>[Trey Rawles / Healthcare Markets &amp; Technology] Twenty healthcare bets for 2027</title>
+      <link>https://www.onhealthcare.tech/p/the-top-20-healthcare-predictions</link>
+      <guid isPermaLink="true">https://www.onhealthcare.tech/p/the-top-20-healthcare-predictions</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+      <description>Predictions with a buyer and a testable result for each. Worth a look: the biggest US healthcare IPO will be an AI-first company that delivers or pays for care; developer platforms that let you test before you call sales will win early rounds; Medicare Advantage keeps gaining share; and buyers will make AI vendors pay for the hard cases their models hand back to staff. The last one is the most practical: ask for last month's exception queue. The author also sells consulting and says so.</description>
+    </item>
+    <item>
+      <title>[LRVHealth] Five healthcare bets for 2027, including personal agents that act for patients</title>
+      <link>https://medcitynews.com/2026/12/one-vc-firms-5-healthcare-predictions-for-2027/</link>
+      <guid isPermaLink="true">https://medcitynews.com/2026/12/one-vc-firms-5-healthcare-predictions-for-2027/</guid>
+      <pubDate>Thu, 24 Dec 2026 19:00:00 GMT</pubDate>
+      <description>Partner Ellen Herlacher says money will follow companies that let personal agents actually do things, such as book, check benefits and fill prescriptions, plus the systems that confirm who an agent represents, limit it and log it. Keith Figlioli expects health systems to stop buying one-off AI tools and pick core platforms, which he says favors Epic, Microsoft and Oracle unless a startup brings something they can't copy. A venture firm describing its own investing areas, reported by MedCity News.</description>
+    </item>
+    <item>
+      <title>[Lily Lyman / Underscore VC] AI services will be bought on results, and someone has to pay for mistakes</title>
+      <link>https://mgmtlifesciences.com/news/lily-lyman-underscore-vc-four-predictions-2027</link>
+      <guid isPermaLink="true">https://mgmtlifesciences.com/news/lily-lyman-underscore-vc-four-predictions-2027</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:00 GMT</pubDate>
+      <description>Four short predictions. The useful one for health software: budgets move to companies that price on a paid claim or finished task, and the open question is who pays when the AI gets it wrong. She expects buyers to ask for accuracy guarantees instead of uptime promises. On the clinical side she says the bottleneck moves from discovery to trials, rollout and reimbursement. Several examples are her firm's own portfolio companies.</description>
+    </item>
+    <item>
+      <title>[Matthew Holt / THCB] Trying to get an in-network answer out of Cigna on New Year's Eve</title>
+      <link>https://thehealthcareblog.com/blog/2026/12/31/checking-in-on-cignas-customer-service/</link>
+      <guid isPermaLink="true">https://thehealthcareblog.com/blog/2026/12/31/checking-in-on-cignas-customer-service/</guid>
+      <pubDate>Thu, 31 Dec 2026 18:00:00 GMT</pubDate>
+      <description>Holt follows up on his physical therapy fight: the facilities listed as in network near him told him they are not, his faxed exception request did not show up for the service agent, and the chat bot could not help. A first-person account of one case, not a study of Cigna, but a clear picture of the directory and prior-approval friction patients still hit.</description>
+    </item>
+    <item>
+      <title>[Keaton Bedell / Bridge] A dating app, a smart ring and a period tracker are buying virtual care</title>
+      <link>https://lnkd.in/p/gdJihf2Z</link>
+      <guid isPermaLink="true">https://lnkd.in/p/gdJihf2Z</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Bedell's pick for the year: Grindr agreed to buy Freddie, Oura agreed to buy Counsel Health and Flo Health announced it is buying Elektra Health. His point is that consumer apps already have the users and are buying the clinical and billing machinery, including insurer contracts. He expects more in 2027. Bridge sells to virtual care operators, and deal values are as he reports them.</description>
+    </item>
     <item>
       <title>[Nikhil Krishnan / Out-Of-Pocket] Ten predictions for health in 2027</title>
       <link>https://www.outofpocket.health/p/out-of-pockets-2027-predictions</link>
