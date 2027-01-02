@@ -4,7 +4,63 @@
     <title>Investor Radar — Conversation Briefing</title>
     <link>https://github.com/mckaythomas/investor-radar</link>
     <description>A two-minute scan of the people, claims and events moving health tech, AI and venture conversations. Each item explains the read, who is talking, what sparked it and why it matters now.</description>
-    <lastBuildDate>Fri, 01 Jan 2027 14:49:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 14:55:13 GMT</lastBuildDate>
+    <item>
+      <title>[Robert Wachter] Ten things to watch in healthcare AI in 2027</title>
+      <link>https://robertwachter.substack.com/p/healthcare-meets-ai-the-ten-things</link>
+      <guid isPermaLink="true">https://robertwachter.substack.com/p/healthcare-meets-ai-the-ten-things</guid>
+      <pubDate>Fri, 01 Jan 2027 18:00:00 GMT</pubDate>
+      <description>The UCSF physician's list: whether scattered AI tools become one platform that reaches from the chart to the patient portal; whether large systems look past Epic's AI; a public backlash; the first big insurer blaming AI for a premium increase; nursing contracts; whether other states copy Utah on autonomous refills; studies with real patients instead of simulated ones; and a trial of a robot doing part of a procedure alone. He discloses advising Curai and Qualified Health, and OpenEvidence's support for a documentary of his book.</description>
+    </item>
+    <item>
+      <title>[Derek Flanzraich / 5HT] Ten consumer health predictions for 2027</title>
+      <link>https://lnkd.in/p/gVDzbUkM</link>
+      <guid isPermaLink="true">https://lnkd.in/p/gVDzbUkM</guid>
+      <pubDate>Wed, 30 Dec 2026 18:00:00 GMT</pubDate>
+      <description>Flanzraich (1st-degree) expects more people to leave traditional coverage for health shares, cash pay or nothing; health companies to compete for people as customers; GLP-1 research moving to addiction and depression; third-party testing seals becoming an advantage; a frontier AI lab moving into clinical care; and peptides becoming just another telehealth product. His tenth is a plug for his own new consumer brand, and the enrollment figure he cites is his.</description>
+    </item>
+    <item>
+      <title>[Adam Farren / Canvas Medical] Five AI questions for 2027</title>
+      <link>https://lnkd.in/p/gNEbB-Ns</link>
+      <guid isPermaLink="true">https://lnkd.in/p/gNEbB-Ns</guid>
+      <pubDate>Tue, 29 Dec 2026 18:00:00 GMT</pubDate>
+      <description>Farren (1st-degree) asks whether Anthropic keeps the enterprise, whether open models take share, whether consumer AI makes money without ads, whether personal agents like Instinct and Muse reach ordinary people (he doubts most will put in the effort), and whether the threat to software companies was overblown. His answer on that last one favors record systems that agents can work inside, which describes Canvas.</description>
+    </item>
+    <item>
+      <title>[Christopher Loumeau] The hospital AI pilots nobody announces dropping</title>
+      <link>https://lnkd.in/p/g73TUHY2</link>
+      <guid isPermaLink="true">https://lnkd.in/p/g73TUHY2</guid>
+      <pubDate>Fri, 01 Jan 2027 15:00:00 GMT</pubDate>
+      <description>Pulls together Becker's reporting on health systems that passed on or struggled with AI tools, including UCHealth declining free agent pilots and HCA redesigning a tool clinicians would not adopt. His ask of investors: check what happened to pilots 6 to 12 months later, how many paid, how many clinicians still use them and what it cost to get there. A commentator's summary of secondhand reporting.</description>
+    </item>
+    <item>
+      <title>[Roger Ehrenberg / Game Changers Ventures] Expect all ten to work, plan for thirds</title>
+      <link>https://lnkd.in/p/g8-kjRj2</link>
+      <guid isPermaLink="true">https://lnkd.in/p/g8-kjRj2</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
+      <description>His rule of thumb for early-stage portfolios: about a third go nowhere, a third roughly return the money and a third do better, with 10 to 15 percent producing venture-scale returns. Fund small experiments before product-market fit and be willing to look wrong for years.</description>
+    </item>
+    <item>
+      <title>[Tau Ventures] Year in review: health AI bets, and a JPM reception January 12</title>
+      <link>https://tau-ventures-newsletter.beehiiv.com/p/january-2027-newsletter</link>
+      <guid isPermaLink="true">https://tau-ventures-newsletter.beehiiv.com/p/january-2027-newsletter</guid>
+      <pubDate>Fri, 01 Jan 2027 14:00:00 GMT</pubDate>
+      <description>The Palo Alto early-stage AI fund reports Assort Health and Iterative Health passing $1B valuations and highlights Alterra Labs, which tests and tunes clinical AI for safety. It is also hosting JPM week drinks in San Francisco on Tuesday January 12, 5 to 7pm; it says it is past capacity and taking a waitlist. All figures are the firm's own.</description>
+    </item>
+    <item>
+      <title>[Brendan Keeler / Health API Guy] Epic will stop showing which version a hospital runs (paywalled)</title>
+      <link>https://healthapiguy.substack.com/p/sunlight-lost</link>
+      <guid isPermaLink="true">https://healthapiguy.substack.com/p/sunlight-lost</guid>
+      <pubDate>Tue, 29 Dec 2026 18:00:00 GMT</pubDate>
+      <description>From the free preview: starting with its February 2027 release, Epic's public FHIR servers will still say they are Epic but no longer report the release number, which anyone could read before. Relevant if you plan integrations around what version a customer is on. The detail behind it is for paid readers.</description>
+    </item>
+    <item>
+      <title>[Brendan Keeler / Health API Guy] Epic is suing Wisconsin over a worker complaint (paywalled)</title>
+      <link>https://healthapiguy.substack.com/p/epic-v-wisconsin-the-agency-back</link>
+      <guid isPermaLink="true">https://healthapiguy.substack.com/p/epic-v-wisconsin-the-agency-back</guid>
+      <pubDate>Wed, 30 Dec 2026 18:00:00 GMT</pubDate>
+      <description>From the free preview: Epic filed in Dane County court on September 9 to keep an employee dispute out of the state's civil rights agency. Keeler links it to recent reporting that Epic helped shape Wisconsin health AI legislation. Only the preview is free, and the court's view is not in it.</description>
+    </item>
     <item>
       <title>[Brendan Keeler / Health API Guy] 2026 in one question: if AI can run software, what happens to the record system?</title>
       <link>https://healthapiguy.substack.com/p/the-2026-health-api-guy-year-in-review</link>
